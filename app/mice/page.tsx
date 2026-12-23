@@ -8,7 +8,7 @@ import type { Connection, GameTag, Shape } from "@/data/mice";
 const SENSORS = [...new Set(mice.map((m) => m.sensor))].sort();
 
 export default function MicePage() {
-  const [maxWeight, setMaxWeight] = useState<number>(120);
+  const [maxWeight, setMaxWeight] = useState<number>(140);
   const [connection, setConnection] = useState<Connection | "all">("all");
   const [maxPrice, setMaxPrice] = useState<number>(45000);
   const [gameTag, setGameTag] = useState<GameTag | "all">("all");
@@ -34,7 +34,7 @@ export default function MicePage() {
   // フィルター変更時にURLを更新
   useEffect(() => {
     const p = new URLSearchParams();
-    if (maxWeight !== 120) p.set("weight", String(maxWeight));
+    if (maxWeight !== 140) p.set("weight", String(maxWeight));
     if (maxPrice !== 45000) p.set("price", String(maxPrice));
     if (connection !== "all") p.set("conn", connection);
     if (gameTag !== "all") p.set("tag", gameTag);
@@ -93,13 +93,13 @@ export default function MicePage() {
               </label>
               <input
                 type="range"
-                min={40} max={120} step={5}
+                min={40} max={140} step={5}
                 value={maxWeight}
                 onChange={(e) => setMaxWeight(Number(e.target.value))}
                 className="w-full accent-blue-500"
               />
               <div className="flex justify-between text-xs text-gray-600 mt-1">
-                <span>40g</span><span>120g</span>
+                <span>40g</span><span>140g</span>
               </div>
             </div>
 
@@ -198,9 +198,9 @@ export default function MicePage() {
             {/* リセット */}
             <button
               onClick={() => {
-                setMaxWeight(120);
+                setMaxWeight(140);
                 setConnection("all");
-                setMaxPrice(30000);
+                setMaxPrice(45000);
                 setGameTag("all");
                 setSensor("all");
                 setShape("all");
@@ -260,7 +260,7 @@ export default function MicePage() {
           {filtered.length === 0 ? (
             <div className="text-center py-20 text-gray-500">
               <p>条件に一致するマウスが見つかりません</p>
-              <button onClick={() => { setMaxWeight(120); setConnection("all"); setMaxPrice(30000); setGameTag("all"); setSensor("all"); setShape("all"); setSearch(""); }}
+              <button onClick={() => { setMaxWeight(140); setConnection("all"); setMaxPrice(45000); setGameTag("all"); setSensor("all"); setShape("all"); setSearch(""); }}
                 className="mt-3 text-xs text-blue-400 hover:text-blue-300 border border-gray-700 rounded-lg px-4 py-1.5">
                 フィルターをリセット
               </button>
