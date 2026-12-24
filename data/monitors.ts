@@ -253,7 +253,7 @@ export const monitors: GamingMonitor[] = [
     releaseYear: 2023,
     isNew: false,
     rtingsScore: 8.7,
-    feelTags: ["rtings 8.7点", "QD-OLED鮮烈な色彩", "G-Sync対応", "ゲーマー高評価"],
+    feelTags: ["rtings 8.7点", "WOLED鮮烈な色彩", "G-Sync対応", "ゲーマー高評価"],
   },
   {
     slug: "lg-27gp950-b",
