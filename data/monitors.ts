@@ -123,7 +123,7 @@ export const monitors: GamingMonitor[] = [
   {
     slug: "alienware-aw2523hf",
     name: "Alienware AW2523HF",
-    brand: "Alienware",
+    brand: "Dell",
     size: 24.5,
     resolution: "1080p",
     refreshRate: 360,
@@ -447,7 +447,7 @@ export const monitors: GamingMonitor[] = [
   {
     slug: "alienware-aw3423dwf",
     name: "Alienware AW3423DWF",
-    brand: "Alienware",
+    brand: "Dell",
     size: 34,
     resolution: "1440p",
     refreshRate: 165,
