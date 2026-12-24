@@ -29,7 +29,7 @@ const comments: Record<string, string> = {
   "logicool-g-pro-x-superlight-2":    "Logicool史上最軽量の60g。HERO 2センサーの精度とトッププロの実績が信頼の証。",
   "pulsar-x2-mini":                   "小手・中手に最適なコンパクト競技マウス。軽量設計でAPEXやVALORANTに強い。",
   "pulsar-x2v2-wireless":             "X2の正常進化版。安定した無線接続と軽量ボディで長時間プレイも快適。",
-  "lamzu-thorn":                      "54gの超軽量ボディにPAW3395搭載。コスパと性能を両立した注目の新世代マウス。",
+  "lamzu-thorn":                      "52gの超軽量エルゴボディにPAW3395搭載。コスパと性能を両立した注目のマウス。",
   "logicool-g-pro-x-superlight":      "初代Superlightも現役。61gの実績モデルで今もプロに支持される安定の一台。",
   "finalmouse-starlight-12":          "マグネシウム合金ボディで超軽量化。唯一無二の素材感とプレミアムな所有感。",
   "razer-viper-v2-pro":               "前世代のプロ標準機。今も多くのプレイヤーが信頼する完成度の高い定番モデル。",
