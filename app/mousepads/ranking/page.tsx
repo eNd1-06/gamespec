@@ -55,7 +55,7 @@ const cospa = [...mousepads].filter((p) => p.price <= 3000).sort((a, b) => calcS
 const comments: Record<string, string> = {
   "steelseries-qck-heavy-l": "厚さ6mmのクッション性が手首への負担を軽減。長時間プレイでも疲れにくい定番Lサイズ。",
   "steelseries-qck-plus": "ゲーミングマウスパッドの不動の定番。滑らかなコントロール系表面で精密エイムを支援。",
-  "logicool-g640": "コントロール系の王道。635×300mmの広めサイズでローセンシプレイヤーにも対応。",
+  "logicool-g640": "コントロール系の王道。460×400mmの広めサイズでローセンシプレイヤーにも対応。",
   "razer-gigantus-v2-l": "デスク全体をカバーするLサイズ。テクスチャ加工でスピードとコントロールを両立。",
   "artisan-hayate-otsu-mid-m": "国産プレミアムパッドの頂点。速度・コントロール・耐久性すべてが別次元の仕上がり。",
   "artisan-zero-soft-xl": "Artisanの超速系フラッグシップ。薄くてスムーズな滑りはスピード重視ゲーマーの最高峰。",
