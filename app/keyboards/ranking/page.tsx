@@ -91,7 +91,7 @@ const comments: Record<string, string> = {
   "logicool-g-pro-x-tkl-lightspeed": "プロゲーマー向けTKLの定番。GX系スイッチ換装可能でカスタム性も高い。",
   "razer-huntsman-v3-pro-tkl": "アナログオプティカルスイッチ搭載。アクチュエーション調整でFPS入力を最適化。",
   "steelseries-apex-pro-tkl-wireless": "業界唯一の磁気センサースイッチ。0.1mm単位の感度調整が可能な革新的なキーボード。",
-  "asus-rog-falchion-ace": "65%コンパクトながら無線対応。タッチパネル搭載の独自インターフェースが特徴。",
+  "asus-rog-falchion-ace": "65%コンパクトな有線モデル。タッチパネル搭載の独自インターフェースが特徴。",
   "wooting-60he": "ラピッドトリガー搭載の先駆者。0.1mm単位の感度調整でVALORANTプロにも人気急上昇。",
   "ducky-one-3-tkl": "カスタムキーボード入門の定番。豊富なカラーバリエーションとビルドクオリティの高さが評価される。",
 };
