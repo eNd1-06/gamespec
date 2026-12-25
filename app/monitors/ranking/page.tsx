@@ -100,7 +100,7 @@ const comments: Record<string, string> = {
   "asus-rog-swift-pg259qn": "360Hz駆動の超高リフレッシュレート機。VALORANTやCSプロも愛用する最速モニター。",
   "msi-mag274qrf": "WQHDでコスパ抜群。165Hz駆動と高解像度を手頃な価格で実現したミドルレンジの最適解。",
   "samsung-odyssey-g7-27": "240Hz VAパネルで深い黒と高コントラストが特徴。迫力の映像とゲーミング性能を両立。",
-  "alienware-aw2524h": "360Hz IPS搭載。高輝度と速い応答速度でFPS競技シーンに強い一台。",
+  "alienware-aw2524h": "500Hz Fast IPS搭載。高輝度と速い応答速度でFPS競技シーンに強い一台。",
 };
 
 function RankCard({ rank, monitor, badge, comment }: { rank: number; monitor: (typeof monitors)[0]; badge?: string; comment?: string }) {
