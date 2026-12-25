@@ -52,7 +52,7 @@ const comments: Record<string, string> = {
   "akracing-premium-v2": "AKRacingの本革仕様プレミアム機。耐久性と高級感を両立した上位モデル。",
   "akracing-nitro-v2": "コスパ重視のエントリー向け。ゲーミングチェア入門として外れのない定番の一台。",
   "secretlab-titan-evo-2022": "世界No.1ゲーミングチェアブランドの主力機。磁気ヘッドピロー等の細部設計が際立つ。",
-  "noblechairs-hero": "ドイツ設計の高級ゲーミングチェア。本革の質感とランバーサポートで長時間プレイを支える。",
+  "noblechairs-hero-black": "ドイツ設計の高級ゲーミングチェア。本革の質感とランバーサポートで長時間プレイを支える。",
   "dxracer-formula-series": "ゲーミングチェアの元祖。シリーズ豊富でサイズ展開が広く体型を選ばない安心の定番ブランド。",
   "gt-racing-ace-series": "1万円台で買えるコスパ特化チェア。初めてゲーミングチェアを試す方の入口として最適。",
 };
