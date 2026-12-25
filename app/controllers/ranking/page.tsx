@@ -51,7 +51,7 @@ const connectionLabel = (c: string) => c === "wireless" ? "無線" : c === "wire
 const comments: Record<string, string> = {
   "sony-dualsense-white": "PS5純正コントローラー。ハプティックとアダプティブトリガーの没入感は唯一無二。",
   "sony-dualsense-edge": "PS5プロコンの決定版。トリガーストップ・背面ボタン・スティック感度調整で競技プレイを最適化。",
-  "xbox-elite-series-2": "Xbox最上位コントローラー。40時間バッテリーと豊富なカスタマイズでPC・Xbox両対応。",
+  "microsoft-xbox-elite-series2": "Xbox最上位コントローラー。40時間バッテリーと豊富なカスタマイズでPC・Xbox両対応。",
   "razer-wolverine-v2-pro": "PS5対応のサードパーティプロコン。6つのエクストラボタンで操作効率が大幅に向上。",
   "nacon-revolution-5-pro": "ホールエフェクトスティック採用でドリフト問題を根本解決。長期使用での信頼性が高い。",
   "scuf-instinct-pro": "SCUF独自の背面パドルシステム。プロゲーマー愛用のカスタムコントローラーの代表格。",
