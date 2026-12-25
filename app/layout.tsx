@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     default: "GameSpec | ゲーミングデバイス スペック絞り込みDB",
     template: "%s | GameSpec",
   },
-  description: "重さ・Hz・スイッチ・価格などのスペックで絞り込めるゲーミングデバイスDB。マウス・モニター・キーボード・ヘッドセット・GPU・チェアなど9カテゴリ360製品を日本語で比較。",
+  description: "重さ・Hz・スイッチ・価格などのスペックで絞り込めるゲーミングデバイスDB。マウス・モニター・キーボード・ヘッドセット・GPU・チェアなど9カテゴリ361製品を日本語で比較。",
   verification: {
     google: "X6orpG-UcJpIZWQ8kOvac6XrXv7_GocQWCtvzKjtPw0",
   },
