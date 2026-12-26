@@ -20,75 +20,67 @@ import {
   CHAIR_VS_PAIRS,
 } from "@/data/vs-pairs";
 
-const BASE_URL = "https://gamespec.vercel.app"; // updated 2026-04-10
+const BASE_URL = "https://gamespec.vercel.app";
+// lastModified は付けない: ページごとの正確な更新日を持たないため、
+// 生成時刻を全URLに入れると不正確な lastmod になり Google に無視されうる。
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const mousePages = mice.map((m) => ({
     url: `${BASE_URL}/mice/${m.slug}`,
-    lastModified: new Date(),
     changeFrequency: "weekly" as const,
     priority: 0.8,
   }));
 
   const monitorPages = monitors.map((m) => ({
     url: `${BASE_URL}/monitors/${m.slug}`,
-    lastModified: new Date(),
     changeFrequency: "weekly" as const,
     priority: 0.8,
   }));
 
   const keyboardPages = keyboards.map((k) => ({
     url: `${BASE_URL}/keyboards/${k.slug}`,
-    lastModified: new Date(),
     changeFrequency: "weekly" as const,
     priority: 0.8,
   }));
 
   const headsetPages = headsets.map((h) => ({
     url: `${BASE_URL}/headsets/${h.slug}`,
-    lastModified: new Date(),
     changeFrequency: "weekly" as const,
     priority: 0.8,
   }));
 
   const mousepadPages = mousepads.map((p) => ({
     url: `${BASE_URL}/mousepads/${p.slug}`,
-    lastModified: new Date(),
     changeFrequency: "weekly" as const,
     priority: 0.8,
   }));
 
   const gpuPages = gpus.map((g) => ({
     url: `${BASE_URL}/gpus/${g.slug}`,
-    lastModified: new Date(),
     changeFrequency: "weekly" as const,
     priority: 0.8,
   }));
 
   const controllerPages = controllers.map((c) => ({
     url: `${BASE_URL}/controllers/${c.slug}`,
-    lastModified: new Date(),
     changeFrequency: "weekly" as const,
     priority: 0.8,
   }));
 
   const earphonePages = earphones.map((e) => ({
     url: `${BASE_URL}/earphones/${e.slug}`,
-    lastModified: new Date(),
     changeFrequency: "weekly" as const,
     priority: 0.8,
   }));
 
   const chairPages = chairs.map((c) => ({
     url: `${BASE_URL}/chairs/${c.slug}`,
-    lastModified: new Date(),
     changeFrequency: "weekly" as const,
     priority: 0.8,
   }));
 
   const miceVsPages = VS_PAIRS.map(([a, b]) => ({
     url: `${BASE_URL}/mice/vs/${a}-vs-${b}`,
-    lastModified: new Date(),
     changeFrequency: "monthly" as const,
     priority: 0.75,
   }));
@@ -97,7 +89,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     monitors.find((m) => m.slug === a) && monitors.find((m) => m.slug === b)
   ).map(([a, b]) => ({
     url: `${BASE_URL}/monitors/vs/${a}-vs-${b}`,
-    lastModified: new Date(),
     changeFrequency: "monthly" as const,
     priority: 0.75,
   }));
@@ -106,7 +97,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     keyboards.find((k) => k.slug === a) && keyboards.find((k) => k.slug === b)
   ).map(([a, b]) => ({
     url: `${BASE_URL}/keyboards/vs/${a}-vs-${b}`,
-    lastModified: new Date(),
     changeFrequency: "monthly" as const,
     priority: 0.75,
   }));
@@ -115,7 +105,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     headsets.find((h) => h.slug === a) && headsets.find((h) => h.slug === b)
   ).map(([a, b]) => ({
     url: `${BASE_URL}/headsets/vs/${a}-vs-${b}`,
-    lastModified: new Date(),
     changeFrequency: "monthly" as const,
     priority: 0.75,
   }));
@@ -124,7 +113,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     mousepads.find((m) => m.slug === a) && mousepads.find((m) => m.slug === b)
   ).map(([a, b]) => ({
     url: `${BASE_URL}/mousepads/vs/${a}-vs-${b}`,
-    lastModified: new Date(),
     changeFrequency: "monthly" as const,
     priority: 0.75,
   }));
@@ -133,7 +121,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     gpus.find((g) => g.slug === a) && gpus.find((g) => g.slug === b)
   ).map(([a, b]) => ({
     url: `${BASE_URL}/gpus/vs/${a}-vs-${b}`,
-    lastModified: new Date(),
     changeFrequency: "monthly" as const,
     priority: 0.75,
   }));
@@ -142,7 +129,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     controllers.find((c) => c.slug === a) && controllers.find((c) => c.slug === b)
   ).map(([a, b]) => ({
     url: `${BASE_URL}/controllers/vs/${a}-vs-${b}`,
-    lastModified: new Date(),
     changeFrequency: "monthly" as const,
     priority: 0.75,
   }));
@@ -151,7 +137,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     earphones.find((e) => e.slug === a) && earphones.find((e) => e.slug === b)
   ).map(([a, b]) => ({
     url: `${BASE_URL}/earphones/vs/${a}-vs-${b}`,
-    lastModified: new Date(),
     changeFrequency: "monthly" as const,
     priority: 0.75,
   }));
@@ -160,74 +145,73 @@ export default function sitemap(): MetadataRoute.Sitemap {
     chairs.find((c) => c.slug === a) && chairs.find((c) => c.slug === b)
   ).map(([a, b]) => ({
     url: `${BASE_URL}/chairs/vs/${a}-vs-${b}`,
-    lastModified: new Date(),
     changeFrequency: "monthly" as const,
     priority: 0.75,
   }));
 
   return [
-    { url: BASE_URL, lastModified: new Date(), changeFrequency: "weekly", priority: 1.0 },
-    { url: `${BASE_URL}/mice`, lastModified: new Date(), changeFrequency: "daily", priority: 0.9 },
-    { url: `${BASE_URL}/mice/ranking`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.9 },
-    { url: `${BASE_URL}/mice/compare`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.8 },
-    { url: `${BASE_URL}/mice/vs`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.85 },
-    { url: `${BASE_URL}/mice/guide`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.9 },
-    { url: `${BASE_URL}/mice/apex`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.85 },
-    { url: `${BASE_URL}/mice/lightweight`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.85 },
-    { url: `${BASE_URL}/mice/wireless`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.85 },
-    { url: `${BASE_URL}/mice/cospa`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.85 },
-    { url: `${BASE_URL}/monitors`, lastModified: new Date(), changeFrequency: "daily", priority: 0.9 },
-    { url: `${BASE_URL}/monitors/ranking`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.9 },
-    { url: `${BASE_URL}/monitors/compare`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.8 },
-    { url: `${BASE_URL}/monitors/vs`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.85 },
-    { url: `${BASE_URL}/monitors/fps`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.85 },
-    { url: `${BASE_URL}/monitors/guide`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.9 },
-    { url: `${BASE_URL}/monitors/1440p`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.85 },
-    { url: `${BASE_URL}/monitors/oled`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.85 },
-    { url: `${BASE_URL}/monitors/budget`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.85 },
-    { url: `${BASE_URL}/keyboards`, lastModified: new Date(), changeFrequency: "daily", priority: 0.9 },
-    { url: `${BASE_URL}/keyboards/ranking`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.9 },
-    { url: `${BASE_URL}/keyboards/compare`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.8 },
-    { url: `${BASE_URL}/keyboards/vs`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.85 },
-    { url: `${BASE_URL}/keyboards/tkl`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.85 },
-    { url: `${BASE_URL}/keyboards/wireless`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.85 },
-    { url: `${BASE_URL}/keyboards/60percent`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.85 },
-    { url: `${BASE_URL}/keyboards/guide`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.9 },
-    { url: `${BASE_URL}/headsets`, lastModified: new Date(), changeFrequency: "daily", priority: 0.9 },
-    { url: `${BASE_URL}/headsets/ranking`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.9 },
-    { url: `${BASE_URL}/headsets/compare`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.8 },
-    { url: `${BASE_URL}/headsets/vs`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.85 },
-    { url: `${BASE_URL}/headsets/fps`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.85 },
-    { url: `${BASE_URL}/headsets/wireless`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.85 },
-    { url: `${BASE_URL}/headsets/guide`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.9 },
-    { url: `${BASE_URL}/mousepads`, lastModified: new Date(), changeFrequency: "daily", priority: 0.9 },
-    { url: `${BASE_URL}/mousepads/ranking`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.9 },
-    { url: `${BASE_URL}/mousepads/compare`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.8 },
-    { url: `${BASE_URL}/mousepads/vs`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.85 },
-    { url: `${BASE_URL}/mousepads/fps`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.85 },
-    { url: `${BASE_URL}/mousepads/guide`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.9 },
-    { url: `${BASE_URL}/gpus`, lastModified: new Date(), changeFrequency: "daily", priority: 0.9 },
-    { url: `${BASE_URL}/gpus/ranking`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.9 },
-    { url: `${BASE_URL}/gpus/compare`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.8 },
-    { url: `${BASE_URL}/gpus/vs`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.85 },
-    { url: `${BASE_URL}/gpus/midrange`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.85 },
-    { url: `${BASE_URL}/gpus/nvidia`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.85 },
-    { url: `${BASE_URL}/gpus/amd`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.85 },
-    { url: `${BASE_URL}/controllers`, lastModified: new Date(), changeFrequency: "daily", priority: 0.9 },
-    { url: `${BASE_URL}/controllers/ranking`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.9 },
-    { url: `${BASE_URL}/controllers/compare`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.8 },
-    { url: `${BASE_URL}/controllers/vs`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.85 },
-    { url: `${BASE_URL}/controllers/fps`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.85 },
-    { url: `${BASE_URL}/earphones`, lastModified: new Date(), changeFrequency: "daily", priority: 0.9 },
-    { url: `${BASE_URL}/earphones/ranking`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.9 },
-    { url: `${BASE_URL}/earphones/compare`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.8 },
-    { url: `${BASE_URL}/earphones/vs`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.85 },
-    { url: `${BASE_URL}/earphones/gaming`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.85 },
-    { url: `${BASE_URL}/chairs`, lastModified: new Date(), changeFrequency: "daily", priority: 0.9 },
-    { url: `${BASE_URL}/chairs/ranking`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.9 },
-    { url: `${BASE_URL}/chairs/compare`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.8 },
-    { url: `${BASE_URL}/chairs/vs`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.85 },
-    { url: `${BASE_URL}/chairs/ergonomic`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.85 },
+    { url: BASE_URL, changeFrequency: "weekly", priority: 1.0 },
+    { url: `${BASE_URL}/mice`, changeFrequency: "daily", priority: 0.9 },
+    { url: `${BASE_URL}/mice/ranking`, changeFrequency: "weekly", priority: 0.9 },
+    { url: `${BASE_URL}/mice/compare`, changeFrequency: "weekly", priority: 0.8 },
+    { url: `${BASE_URL}/mice/vs`, changeFrequency: "weekly", priority: 0.85 },
+    { url: `${BASE_URL}/mice/guide`, changeFrequency: "weekly", priority: 0.9 },
+    { url: `${BASE_URL}/mice/apex`, changeFrequency: "weekly", priority: 0.85 },
+    { url: `${BASE_URL}/mice/lightweight`, changeFrequency: "weekly", priority: 0.85 },
+    { url: `${BASE_URL}/mice/wireless`, changeFrequency: "weekly", priority: 0.85 },
+    { url: `${BASE_URL}/mice/cospa`, changeFrequency: "weekly", priority: 0.85 },
+    { url: `${BASE_URL}/monitors`, changeFrequency: "daily", priority: 0.9 },
+    { url: `${BASE_URL}/monitors/ranking`, changeFrequency: "weekly", priority: 0.9 },
+    { url: `${BASE_URL}/monitors/compare`, changeFrequency: "weekly", priority: 0.8 },
+    { url: `${BASE_URL}/monitors/vs`, changeFrequency: "weekly", priority: 0.85 },
+    { url: `${BASE_URL}/monitors/fps`, changeFrequency: "weekly", priority: 0.85 },
+    { url: `${BASE_URL}/monitors/guide`, changeFrequency: "weekly", priority: 0.9 },
+    { url: `${BASE_URL}/monitors/1440p`, changeFrequency: "weekly", priority: 0.85 },
+    { url: `${BASE_URL}/monitors/oled`, changeFrequency: "weekly", priority: 0.85 },
+    { url: `${BASE_URL}/monitors/budget`, changeFrequency: "weekly", priority: 0.85 },
+    { url: `${BASE_URL}/keyboards`, changeFrequency: "daily", priority: 0.9 },
+    { url: `${BASE_URL}/keyboards/ranking`, changeFrequency: "weekly", priority: 0.9 },
+    { url: `${BASE_URL}/keyboards/compare`, changeFrequency: "weekly", priority: 0.8 },
+    { url: `${BASE_URL}/keyboards/vs`, changeFrequency: "weekly", priority: 0.85 },
+    { url: `${BASE_URL}/keyboards/tkl`, changeFrequency: "weekly", priority: 0.85 },
+    { url: `${BASE_URL}/keyboards/wireless`, changeFrequency: "weekly", priority: 0.85 },
+    { url: `${BASE_URL}/keyboards/60percent`, changeFrequency: "weekly", priority: 0.85 },
+    { url: `${BASE_URL}/keyboards/guide`, changeFrequency: "weekly", priority: 0.9 },
+    { url: `${BASE_URL}/headsets`, changeFrequency: "daily", priority: 0.9 },
+    { url: `${BASE_URL}/headsets/ranking`, changeFrequency: "weekly", priority: 0.9 },
+    { url: `${BASE_URL}/headsets/compare`, changeFrequency: "weekly", priority: 0.8 },
+    { url: `${BASE_URL}/headsets/vs`, changeFrequency: "weekly", priority: 0.85 },
+    { url: `${BASE_URL}/headsets/fps`, changeFrequency: "weekly", priority: 0.85 },
+    { url: `${BASE_URL}/headsets/wireless`, changeFrequency: "weekly", priority: 0.85 },
+    { url: `${BASE_URL}/headsets/guide`, changeFrequency: "weekly", priority: 0.9 },
+    { url: `${BASE_URL}/mousepads`, changeFrequency: "daily", priority: 0.9 },
+    { url: `${BASE_URL}/mousepads/ranking`, changeFrequency: "weekly", priority: 0.9 },
+    { url: `${BASE_URL}/mousepads/compare`, changeFrequency: "weekly", priority: 0.8 },
+    { url: `${BASE_URL}/mousepads/vs`, changeFrequency: "weekly", priority: 0.85 },
+    { url: `${BASE_URL}/mousepads/fps`, changeFrequency: "weekly", priority: 0.85 },
+    { url: `${BASE_URL}/mousepads/guide`, changeFrequency: "weekly", priority: 0.9 },
+    { url: `${BASE_URL}/gpus`, changeFrequency: "daily", priority: 0.9 },
+    { url: `${BASE_URL}/gpus/ranking`, changeFrequency: "weekly", priority: 0.9 },
+    { url: `${BASE_URL}/gpus/compare`, changeFrequency: "weekly", priority: 0.8 },
+    { url: `${BASE_URL}/gpus/vs`, changeFrequency: "weekly", priority: 0.85 },
+    { url: `${BASE_URL}/gpus/midrange`, changeFrequency: "weekly", priority: 0.85 },
+    { url: `${BASE_URL}/gpus/nvidia`, changeFrequency: "weekly", priority: 0.85 },
+    { url: `${BASE_URL}/gpus/amd`, changeFrequency: "weekly", priority: 0.85 },
+    { url: `${BASE_URL}/controllers`, changeFrequency: "daily", priority: 0.9 },
+    { url: `${BASE_URL}/controllers/ranking`, changeFrequency: "weekly", priority: 0.9 },
+    { url: `${BASE_URL}/controllers/compare`, changeFrequency: "weekly", priority: 0.8 },
+    { url: `${BASE_URL}/controllers/vs`, changeFrequency: "weekly", priority: 0.85 },
+    { url: `${BASE_URL}/controllers/fps`, changeFrequency: "weekly", priority: 0.85 },
+    { url: `${BASE_URL}/earphones`, changeFrequency: "daily", priority: 0.9 },
+    { url: `${BASE_URL}/earphones/ranking`, changeFrequency: "weekly", priority: 0.9 },
+    { url: `${BASE_URL}/earphones/compare`, changeFrequency: "weekly", priority: 0.8 },
+    { url: `${BASE_URL}/earphones/vs`, changeFrequency: "weekly", priority: 0.85 },
+    { url: `${BASE_URL}/earphones/gaming`, changeFrequency: "weekly", priority: 0.85 },
+    { url: `${BASE_URL}/chairs`, changeFrequency: "daily", priority: 0.9 },
+    { url: `${BASE_URL}/chairs/ranking`, changeFrequency: "weekly", priority: 0.9 },
+    { url: `${BASE_URL}/chairs/compare`, changeFrequency: "weekly", priority: 0.8 },
+    { url: `${BASE_URL}/chairs/vs`, changeFrequency: "weekly", priority: 0.85 },
+    { url: `${BASE_URL}/chairs/ergonomic`, changeFrequency: "weekly", priority: 0.85 },
     ...miceVsPages,
     ...monitorVsPages,
     ...keyboardVsPages,
