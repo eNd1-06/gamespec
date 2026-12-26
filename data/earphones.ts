@@ -120,7 +120,7 @@ export const earphones: GamingEarphone[] = [
     price: 7480,
     amazonUrl: "https://www.amazon.co.jp/s?k=Moondrop+Aria+2&tag=gamespec-22",
     recommendFor: ["fps", "music"],
-    releaseYear: 2024, isNew: true,
+    releaseYear: 2024, isNew: false,
   },
   {
     slug: "sennheiser-ie-300",
@@ -208,7 +208,7 @@ export const earphones: GamingEarphone[] = [
     price: 19980,
     amazonUrl: "https://www.amazon.co.jp/s?k=SteelSeries+Arctis+GameBuds&tag=gamespec-22",
     recommendFor: ["fps", "competitive", "console"],
-    releaseYear: 2024, isNew: true,
+    releaseYear: 2024, isNew: false,
     feelTags: ["16ms低遅延で競技に使えるレベル", "PC・PS5・Switchマルチ対応", "ANC付きゲーミングイヤホンの新定番"],
   },
   {
@@ -388,7 +388,7 @@ export const earphones: GamingEarphone[] = [
     price: 8980,
     amazonUrl: "https://www.amazon.co.jp/s?k=Moondrop+Aria+2&tag=gamespec-22",
     recommendFor: ["music", "fps"],
-    releaseYear: 2024, isNew: true,
+    releaseYear: 2024, isNew: false,
   },
   {
     slug: "jabra-evolve2-buds",
@@ -416,7 +416,7 @@ export const earphones: GamingEarphone[] = [
     price: 9980,
     amazonUrl: "https://www.amazon.co.jp/s?k=final+ZE3000+SPD&tag=gamespec-22",
     recommendFor: ["fps", "competitive", "casual"],
-    releaseYear: 2024, isNew: true,
+    releaseYear: 2024, isNew: false,
     feelTags: ["20ms低遅延・ゲーミング対応ワイヤレス", "日本ブランドの音質", "コスパ◎"],
   },
   {
@@ -462,7 +462,7 @@ export const earphones: GamingEarphone[] = [
     price: 4980,
     amazonUrl: "https://www.amazon.co.jp/s?k=7Hz+Salnotes+Zero+2&tag=gamespec-22",
     recommendFor: ["music", "fps", "casual"],
-    releaseYear: 2024, isNew: true,
+    releaseYear: 2024, isNew: false,
   },
   {
     slug: "kz-zs10-pro-x",
