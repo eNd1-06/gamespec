@@ -368,7 +368,7 @@ export const monitors: GamingMonitor[] = [
     amazonUrl: "https://www.amazon.co.jp/dp/B0BVS9KX1T?tag=gamespec-22",
     recommendFor: ["apex", "fps", "competitive"],
     releaseYear: 2023,
-    isNew: true,
+    isNew: false,
     rtingsScore: 7.7,
     feelTags: ["390Hz Fast IPS", "コスパ高評価", "中価格帯最速クラス", "FreeSync対応"],
   },
@@ -482,7 +482,7 @@ export const monitors: GamingMonitor[] = [
     amazonUrl: "https://www.amazon.co.jp/dp/B0BZV63Q5D?tag=gamespec-22",
     recommendFor: ["rpg", "fps"],
     releaseYear: 2023,
-    isNew: true,
+    isNew: false,
   },
   {
     slug: "aoc-q27g3xmn",
@@ -501,7 +501,7 @@ export const monitors: GamingMonitor[] = [
     amazonUrl: "https://www.amazon.co.jp/dp/B0CHL2BV7B?tag=gamespec-22",
     recommendFor: ["fps", "competitive"],
     releaseYear: 2023,
-    isNew: true,
+    isNew: false,
   },
   {
     slug: "asus-rog-swift-pg259qnr",
@@ -538,7 +538,7 @@ export const monitors: GamingMonitor[] = [
     amazonUrl: "https://www.amazon.co.jp/dp/B0C3M7LRR1?tag=gamespec-22",
     recommendFor: ["rpg", "fps"],
     releaseYear: 2023,
-    isNew: true,
+    isNew: false,
   },
   {
     slug: "benq-ex2780q",
@@ -594,7 +594,7 @@ export const monitors: GamingMonitor[] = [
     amazonUrl: "https://www.amazon.co.jp/dp/B0CW9WFVDF?tag=gamespec-22",
     recommendFor: ["rpg", "fps", "competitive"],
     releaseYear: 2024,
-    isNew: true,
+    isNew: false,
   },
   {
     slug: "samsung-odyssey-g3-27",
@@ -652,7 +652,7 @@ export const monitors: GamingMonitor[] = [
     amazonUrl: "https://www.amazon.co.jp/dp/B0CFL9QFYT?tag=gamespec-22",
     recommendFor: ["fps", "apex", "competitive"],
     releaseYear: 2024,
-    isNew: true,
+    isNew: false,
     rtingsScore: 8.3,
     feelTags: ["540Hz Fast IPS", "ESL/BLASTプロリーグ採用", "Reflex Latency Analyzer", "鮮明な発色"],
   },
