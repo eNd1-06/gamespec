@@ -67,7 +67,7 @@ export const keyboards: GamingKeyboard[] = [
     amazonUrl: "https://www.amazon.co.jp/dp/B0CJ7J1B5G?tag=gamespec-22",
     recommendFor: ["fps", "apex", "competitive"],
     releaseYear: 2023,
-    isNew: true,
+    isNew: false,
     feelTags: ["CS2プロ最人気", "アナログ光学式", "8000Hz対応", "ラピッドトリガー0.1mm"],
   },
   {
@@ -300,7 +300,7 @@ export const keyboards: GamingKeyboard[] = [
     amazonUrl: "https://www.amazon.co.jp/dp/B0C28BGYTV?tag=gamespec-22",
     recommendFor: ["fps", "competitive", "typing"],
     releaseYear: 2023,
-    isNew: true,
+    isNew: false,
   },
   {
     slug: "roccat-vulcan-ii-mini-air",
