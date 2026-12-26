@@ -88,7 +88,7 @@ export const mice: GamingMouse[] = [
     amazonUrl: "https://www.amazon.co.jp/dp/B0CV2R34P9?tag=gamespec-22",
     recommendFor: ["apex", "fps"],
     releaseYear: 2024,
-    isNew: true,
+    isNew: false,
     feelTags: ["プロ使用率世界1位", "8000Hz対応", "フラット形状", "Focus Pro 35K", "CS2定番"],
   },
   {
@@ -428,7 +428,7 @@ export const mice: GamingMouse[] = [
     amazonUrl: "https://www.amazon.co.jp/dp/B0CHYGV65R?tag=gamespec-22",
     recommendFor: ["apex", "fps"],
     releaseYear: 2023,
-    isNew: true,
+    isNew: false,
     feelTags: ["45g超軽量", "4000Hzワイヤレス", "コンパクト超軽量", "FPS競技向け"],
   },
   {
@@ -618,7 +618,7 @@ export const mice: GamingMouse[] = [
     amazonUrl: "https://www.amazon.co.jp/dp/B0C1XCXZGN?tag=gamespec-22",
     recommendFor: ["apex", "fps"],
     releaseYear: 2023,
-    isNew: true,
+    isNew: false,
     feelTags: ["Aim Lab共同設計", "8000Hzワイヤレス", "54g軽量", "AimPoint Proセンサー"],
   },
   {
@@ -661,7 +661,7 @@ export const mice: GamingMouse[] = [
     amazonUrl: "https://www.amazon.co.jp/dp/B0CHX8KDWG?tag=gamespec-22",
     recommendFor: ["apex", "fps"],
     releaseYear: 2023,
-    isNew: true,
+    isNew: false,
     feelTags: ["45g超軽量", "コンパクト形状", "4000Hzワイヤレス", "小さめ手向け"],
   },
   {
@@ -704,7 +704,7 @@ export const mice: GamingMouse[] = [
     amazonUrl: "https://www.amazon.co.jp/dp/B0C6FXMKNR?tag=gamespec-22",
     recommendFor: ["apex", "fps"],
     releaseYear: 2023,
-    isNew: true,
+    isNew: false,
   },
   {
     slug: "steelseries-rival-3",
@@ -935,7 +935,7 @@ export const mice: GamingMouse[] = [
     amazonUrl: "https://www.amazon.co.jp/dp/B0CQ6B1H4S?tag=gamespec-22",
     recommendFor: ["apex", "fps"],
     releaseYear: 2024,
-    isNew: true,
+    isNew: false,
     feelTags: ["5000円以下最安PAW3395", "52g超軽量ワイヤレス", "コスパ最強"],
   },
   {
@@ -978,7 +978,7 @@ export const mice: GamingMouse[] = [
     amazonUrl: "https://www.amazon.co.jp/dp/B0CJDLKHNM?tag=gamespec-22",
     recommendFor: ["apex", "fps"],
     releaseYear: 2023,
-    isNew: true,
+    isNew: false,
   },
   {
     slug: "corsair-harpoon-rgb-wireless",
@@ -1231,7 +1231,7 @@ export const mice: GamingMouse[] = [
     amazonUrl: "https://www.amazon.co.jp/dp/B0CRKM9VJM?tag=gamespec-22",
     recommendFor: ["apex", "fps"],
     releaseYear: 2024,
-    isNew: true,
+    isNew: false,
   },
   {
     slug: "endgame-gear-op1we",
@@ -1400,7 +1400,7 @@ export const mice: GamingMouse[] = [
     amazonUrl: "https://www.amazon.co.jp/dp/B0C28B76WK?tag=gamespec-22",
     recommendFor: ["apex", "fps"],
     releaseYear: 2023,
-    isNew: true,
+    isNew: false,
   },
   {
     slug: "steelseries-aerox-9-wireless",
@@ -1526,7 +1526,7 @@ export const mice: GamingMouse[] = [
     amazonUrl: "https://www.amazon.co.jp/dp/B0CHX8G9J6?tag=gamespec-22",
     recommendFor: ["apex", "fps"],
     releaseYear: 2023,
-    isNew: true,
+    isNew: false,
   },
   {
     slug: "razer-naga-v2-pro",
@@ -1652,7 +1652,7 @@ export const mice: GamingMouse[] = [
     amazonUrl: "https://www.amazon.co.jp/dp/B0CR5J3KTL?tag=gamespec-22",
     recommendFor: ["apex", "fps"],
     releaseYear: 2024,
-    isNew: true,
+    isNew: false,
   },
   {
     slug: "logicool-g502-x",
@@ -1967,7 +1967,7 @@ export const mice: GamingMouse[] = [
     amazonUrl: "https://www.amazon.co.jp/dp/B0CRJXFVKD?tag=gamespec-22",
     recommendFor: ["apex", "fps"],
     releaseYear: 2024,
-    isNew: true,
+    isNew: false,
   },
   {
     slug: "zowie-ec3-c",
@@ -2093,7 +2093,7 @@ export const mice: GamingMouse[] = [
     amazonUrl: "https://www.amazon.co.jp/dp/B0CLRW9X5V?tag=gamespec-22",
     recommendFor: ["apex", "fps"],
     releaseYear: 2024,
-    isNew: true,
+    isNew: false,
   },
   {
     slug: "finalmouse-ue-2",
