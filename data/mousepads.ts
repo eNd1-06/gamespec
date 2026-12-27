@@ -391,7 +391,7 @@ export const mousepads: GamingMousepad[] = [
   },
   {
     slug: "skypad-3-xl",
-    name: "SkyPad 3.0 XL",
+    name: "3.0 XL",
     brand: "SkyPad",
     width: 500, height: 420, thickness: 4,
     size: "XL", surface: "速度系", material: "ガラス",
