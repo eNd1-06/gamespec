@@ -347,7 +347,7 @@ export const earphones: GamingEarphone[] = [
   // --- 追加製品 ---
   {
     slug: "razer-moray-wired",
-    name: "Razer Moray",
+    name: "Moray",
     brand: "Razer",
     connection: "wired",
     driver: "ダイナミック型",
@@ -362,7 +362,7 @@ export const earphones: GamingEarphone[] = [
   },
   {
     slug: "steelseries-tusq",
-    name: "SteelSeries Tusq",
+    name: "Tusq",
     brand: "SteelSeries",
     connection: "wired",
     driver: "ダイナミック型",
