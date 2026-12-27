@@ -175,7 +175,7 @@ export const headsets: GamingHeadset[] = [
     amazonUrl: "https://www.amazon.co.jp/dp/B0CJ1TNCGP?tag=gamespec-22",
     recommendFor: ["fps", "immersive", "console"],
     releaseYear: 2023,
-    isNew: true,
+    isNew: false,
   },
   {
     slug: "sony-inzone-h9",
