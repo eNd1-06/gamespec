@@ -263,7 +263,7 @@ export const controllers: GamingController[] = [
   // --- Switch ---
   {
     slug: "nintendo-pro-controller",
-    name: "Nintendo Switch Proコントローラー",
+    name: "Switch Proコントローラー",
     brand: "Nintendo",
     platform: "Switch",
     connection: "wireless",
@@ -487,7 +487,7 @@ export const controllers: GamingController[] = [
   },
   {
     slug: "backbone-one-ps-edition-iphone",
-    name: "Backbone One PlayStation Edition (Lightning)",
+    name: "One PlayStation Edition (Lightning)",
     brand: "Backbone",
     platform: "マルチ",
     connection: "wired",
