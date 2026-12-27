@@ -489,7 +489,7 @@ export const mousepads: GamingMousepad[] = [
     amazonUrl: "https://www.amazon.co.jp/dp/B0CRKP4VNM?tag=gamespec-22",
     recommendFor: ["fps", "apex", "competitive"],
     releaseYear: 2024,
-    isNew: true,
+    isNew: false,
     feelTags: ["ハイブリッドの新定番", "速度とコントロールを高次元で両立", "撥水加工済み"],
   },
   {
@@ -528,6 +528,6 @@ export const mousepads: GamingMousepad[] = [
     amazonUrl: "https://www.amazon.co.jp/dp/B0CJ3XPMGK?tag=gamespec-22",
     recommendFor: ["fps", "casual"],
     releaseYear: 2023,
-    isNew: true,
+    isNew: false,
   },
 ];
