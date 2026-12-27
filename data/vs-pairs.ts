@@ -551,7 +551,6 @@ export const CHAIR_VS_PAIRS: [string, string][] = [
   ["akracing-premium-v2", "noblechairs-hero-black"],
   ["akracing-premium-v2", "razer-iskur-v2"],
   ["akracing-pro-x-v2", "akracing-nitro-v2"],
-  ["akracing-nitro-v2", "akracing-nitro-v2-black"],
 
   // ── DXRacer・Razer・Cougar ──
   ["dxracer-formula-series", "dxracer-craft-series"],
