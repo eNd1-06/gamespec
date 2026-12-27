@@ -534,6 +534,6 @@ export const gpus: GamingGpu[] = [
     price: 29800,
     amazonUrl: "https://www.amazon.co.jp/s?k=RX+7500+XT+ASUS&tag=gamespec-22",
     recommendFor: ["1080p", "fps", "competitive"],
-    releaseYear: 2024, isNew: true,
+    releaseYear: 2024, isNew: false,
   },
 ];

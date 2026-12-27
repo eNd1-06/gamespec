@@ -305,7 +305,7 @@ export const controllers: GamingController[] = [
     price: 8480,
     amazonUrl: "https://www.amazon.co.jp/s?k=8BitDo+Ultimate+2C&tag=gamespec-22",
     recommendFor: ["casual", "rpg", "competitive"],
-    releaseYear: 2024, isNew: true,
+    releaseYear: 2024, isNew: false,
   },
   // --- PC向け ---
   {
