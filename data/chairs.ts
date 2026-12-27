@@ -369,7 +369,7 @@ export const chairs: GamingChair[] = [
     price: 39800,
     amazonUrl: "https://www.amazon.co.jp/s?k=FlexiSpot+OC14&tag=gamespec-22",
     recommendFor: ["long-session", "back-pain", "office"],
-    releaseYear: 2023, isNew: true,
+    releaseYear: 2023, isNew: false,
     feelTags: ["4万円以下のエルゴノミクス最有力候補", "メッシュで夏も快適", "腰痛対策コスパNo.1クラス"],
   },
   {
