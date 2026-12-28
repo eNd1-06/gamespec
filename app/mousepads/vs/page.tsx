@@ -6,11 +6,11 @@ import { VS_PAIRS } from "@/app/mousepads/vs/[pair]/page";
 const BASE_URL = "https://gamespec.vercel.app";
 
 export const metadata: Metadata = {
-  title: "ゲーミングマウスパッド 比較一覧【2025年】人気モデルを徹底比較",
+  title: "ゲーミングマウスパッド 比較一覧【2026年】人気モデルを徹底比較",
   description: "QcK Heavy vs G640 など、人気ゲーミングマウスパッドの2製品比較ページ一覧。サイズ・表面タイプ・厚さ・価格を並べて確認できます。",
   alternates: { canonical: `${BASE_URL}/mousepads/vs` },
   openGraph: {
-    title: "ゲーミングマウスパッド 比較一覧【2025年】",
+    title: "ゲーミングマウスパッド 比較一覧【2026年】",
     description: "人気ゲーミングマウスパッドの2製品比較ページ一覧。サイズ・表面・価格を徹底比較。",
     type: "website",
     url: `${BASE_URL}/mousepads/vs`,
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary",
-    title: "ゲーミングマウスパッド 比較一覧【2025年】",
+    title: "ゲーミングマウスパッド 比較一覧【2026年】",
     description: "人気ゲーミングマウスパッドの2製品比較ページ一覧。",
   },
 };
