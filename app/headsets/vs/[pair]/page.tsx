@@ -36,7 +36,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const [slugA, slugB] = parsed;
   const hA = headsets.find((h) => h.slug === slugA)!;
   const hB = headsets.find((h) => h.slug === slugB)!;
-  const title = `${hA.name} vs ${hB.name} 比較【2025年】スペック・音質・価格`;
+  const title = `${hA.name} vs ${hB.name} 比較【2026年】スペック・音質・価格`;
   const description = `${hA.name}（${hA.weight}g・¥${hA.price.toLocaleString()}）と${hB.name}（${hB.weight}g・¥${hB.price.toLocaleString()}）を徹底比較。接続方式・バッテリー・ノイキャンの違いを解説。`;
   return {
     title,

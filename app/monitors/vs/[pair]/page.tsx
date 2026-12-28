@@ -36,7 +36,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const [slugA, slugB] = parsed;
   const mA = monitors.find((m) => m.slug === slugA)!;
   const mB = monitors.find((m) => m.slug === slugB)!;
-  const title = `${mA.name} vs ${mB.name} 比較【2025年】スペック・リフレッシュレート・価格`;
+  const title = `${mA.name} vs ${mB.name} 比較【2026年】スペック・リフレッシュレート・価格`;
   const description = `${mA.name}（${mA.refreshRate}Hz・${mA.resolution}・¥${mA.price.toLocaleString()}）と${mB.name}（${mB.refreshRate}Hz・${mB.resolution}・¥${mB.price.toLocaleString()}）のスペックを徹底比較。`;
   return {
     title,

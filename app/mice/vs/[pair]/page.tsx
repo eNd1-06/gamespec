@@ -35,7 +35,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const [slugA, slugB] = parsed;
   const mA = mice.find((m) => m.slug === slugA)!;
   const mB = mice.find((m) => m.slug === slugB)!;
-  const title = `${mA.name} vs ${mB.name} 比較【2025年】スペック・重さ・価格`;
+  const title = `${mA.name} vs ${mB.name} 比較【2026年】スペック・重さ・価格`;
   const description = `${mA.name}（${mA.weight}g・¥${mA.price.toLocaleString()}）と${mB.name}（${mB.weight}g・¥${mB.price.toLocaleString()}）のスペックを徹底比較。重さ・センサー・ポーリングレート・価格の違いを解説。`;
   return {
     title,

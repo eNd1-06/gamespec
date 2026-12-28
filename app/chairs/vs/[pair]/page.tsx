@@ -36,7 +36,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const [slugA, slugB] = parsed;
   const cA = chairs.find((c) => c.slug === slugA)!;
   const cB = chairs.find((c) => c.slug === slugB)!;
-  const title = `${cA.name} vs ${cB.name} 比較【2025年】ゲーミングチェア スペック・価格`;
+  const title = `${cA.name} vs ${cB.name} 比較【2026年】ゲーミングチェア スペック・価格`;
   const description = `${cA.name}（${cA.type}・¥${cA.price.toLocaleString()}）と${cB.name}（${cB.type}・¥${cB.price.toLocaleString()}）を徹底比較。素材・機能・価格の違いを解説。`;
   return {
     title,
