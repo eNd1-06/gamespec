@@ -5,12 +5,12 @@ import { gpus } from "@/data/gpus";
 const BASE_URL = "https://gamespec.vercel.app";
 
 export const metadata: Metadata = {
-  title: "AMD Radeon ゲーミングGPUおすすめ2026【RX 7000シリーズ全モデル比較】",
-  description: "AMD Radeon RXゲーミングGPUのおすすめをRX 7900 XTX・7800 XT・7600などシリーズ別に比較。FSR・高VRAMコスパモデルをスペックデータで厳選紹介。",
+  title: "AMD Radeon ゲーミングGPUおすすめ2026【RX 9000・7000シリーズ比較】",
+  description: "AMD Radeon RXゲーミングGPUのおすすめをRX 9070 XT・7900 XTX・7800 XTなどシリーズ別に比較。FSR・高VRAMコスパモデルをスペックデータで厳選紹介。",
   alternates: { canonical: `${BASE_URL}/gpus/amd` },
   openGraph: {
     title: "AMD RadeonゲーミングGPUおすすめ2026 | GameSpec",
-    description: "RX 7000シリーズのAMD GPUをVRAM・TDP・価格で比較。FSR対応でコスパ最強モデルを厳選。",
+    description: "RX 9000・7000シリーズのAMD GPUをVRAM・TDP・価格で比較。FSR対応でコスパ最強モデルを厳選。",
     type: "website",
     url: `${BASE_URL}/gpus/amd`,
     siteName: "GameSpec",
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary",
     title: "AMD RadeonゲーミングGPUおすすめ2026 | GameSpec",
-    description: "RX 7000シリーズのAMD GPUをスペックで比較。",
+    description: "RX 9000・7000シリーズのAMD GPUをスペックで比較。",
   },
 };
 
@@ -88,7 +88,7 @@ export default function AmdGpuPage() {
       <main className="max-w-3xl mx-auto px-4 py-8">
         <h1 className="text-2xl font-bold text-white mb-2">AMD Radeon ゲーミングGPUおすすめ2026</h1>
         <p className="text-sm text-gray-400 mb-8">
-          RX 7000シリーズを中心にAMD Radeon GPUをティア別に比較。全{gpus.length}製品中、AMD{amdGpus.length}製品を掲載。同価格帯でVRAMが多くコスパに優れるモデルを厳選。
+          RX 9000・7000シリーズのAMD Radeon GPUをティア別に比較。全{gpus.length}製品中、AMD{amdGpus.length}製品を掲載。同価格帯でVRAMが多くコスパに優れるモデルを厳選。
         </p>
 
         {/* AMDの強み */}
@@ -106,7 +106,7 @@ export default function AmdGpuPage() {
           <p className="text-xs text-gray-500 mb-2">目次</p>
           <ul className="space-y-1">
             {flagship.length > 0 && <li><a href="#flagship" className="text-sm text-blue-400 hover:text-blue-300">▶ フラッグシップ（RX 7900 XTX・XT）</a></li>}
-            {highend.length > 0 && <li><a href="#highend" className="text-sm text-blue-400 hover:text-blue-300">▶ ハイエンド（RX 7800 XT・7900 GRE）</a></li>}
+            {highend.length > 0 && <li><a href="#highend" className="text-sm text-blue-400 hover:text-blue-300">▶ ハイエンド（RX 9070 XT・9070・7800 XT）</a></li>}
             {midrange.length > 0 && <li><a href="#midrange" className="text-sm text-blue-400 hover:text-blue-300">▶ ミドル（RX 7700 XT・7600 XT）</a></li>}
             {entry.length > 0 && <li><a href="#entry" className="text-sm text-blue-400 hover:text-blue-300">▶ エントリー（RX 7600・7500 XT）</a></li>}
           </ul>
@@ -121,7 +121,7 @@ export default function AmdGpuPage() {
         )}
         {highend.length > 0 && (
           <section id="highend" className="mb-12">
-            <h2 className="text-lg font-bold text-white mb-1">ハイエンド（RX 7800 XT・7900 GRE）</h2>
+            <h2 className="text-lg font-bold text-white mb-1">ハイエンド（RX 9070 XT・9070・7800 XT）</h2>
             <p className="text-xs text-gray-500 mb-4">1440p高設定・4Kミドル設定をカバー。コスパ重視のパワーユーザー向け。</p>
             <div className="space-y-3">{highend.map((g, i) => <GpuCard key={g.slug} gpu={g} rank={i + 1} badge="ハイエンド" />)}</div>
           </section>
