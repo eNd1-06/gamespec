@@ -36,7 +36,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const [slugA, slugB] = parsed;
   const mA = mousepads.find((m) => m.slug === slugA)!;
   const mB = mousepads.find((m) => m.slug === slugB)!;
-  const title = `${mA.name} vs ${mB.name} 比較【2025年】マウスパッド スペック・価格`;
+  const title = `${mA.name} vs ${mB.name} 比較【2026年】マウスパッド スペック・価格`;
   const description = `${mA.name}（${mA.size}・¥${mA.price.toLocaleString()}）と${mB.name}（${mB.size}・¥${mB.price.toLocaleString()}）を徹底比較。サイズ・表面素材・厚さ・価格の違いを解説。`;
   return {
     title,
