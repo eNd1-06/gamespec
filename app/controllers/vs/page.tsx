@@ -6,11 +6,11 @@ import { VS_PAIRS } from "@/app/controllers/vs/[pair]/page";
 const BASE_URL = "https://gamespec.vercel.app";
 
 export const metadata: Metadata = {
-  title: "ゲーミングコントローラー 比較一覧【2025年】人気モデルを徹底比較",
+  title: "ゲーミングコントローラー 比較一覧【2026年】人気モデルを徹底比較",
   description: "DualSense vs Xbox など、人気ゲーミングコントローラーの2製品比較ページ一覧。機能・接続方式・重さ・価格を並べて確認できます。",
   alternates: { canonical: `${BASE_URL}/controllers/vs` },
   openGraph: {
-    title: "ゲーミングコントローラー 比較一覧【2025年】",
+    title: "ゲーミングコントローラー 比較一覧【2026年】",
     description: "人気ゲーミングコントローラーの2製品比較ページ一覧。機能・価格を徹底比較。",
     type: "website",
     url: `${BASE_URL}/controllers/vs`,
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary",
-    title: "ゲーミングコントローラー 比較一覧【2025年】",
+    title: "ゲーミングコントローラー 比較一覧【2026年】",
     description: "人気ゲーミングコントローラーの2製品比較ページ一覧。",
   },
 };

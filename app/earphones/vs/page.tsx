@@ -6,11 +6,11 @@ import { VS_PAIRS } from "@/app/earphones/vs/[pair]/page";
 const BASE_URL = "https://gamespec.vercel.app";
 
 export const metadata: Metadata = {
-  title: "ゲーミングイヤホン 比較一覧【2025年】人気モデルを徹底比較",
+  title: "ゲーミングイヤホン 比較一覧【2026年】人気モデルを徹底比較",
   description: "final VR3000 vs Razer Moray など、人気ゲーミングイヤホンの2製品比較ページ一覧。ドライバー・接続方式・重さ・価格を並べて確認できます。",
   alternates: { canonical: `${BASE_URL}/earphones/vs` },
   openGraph: {
-    title: "ゲーミングイヤホン 比較一覧【2025年】",
+    title: "ゲーミングイヤホン 比較一覧【2026年】",
     description: "人気ゲーミングイヤホンの2製品比較ページ一覧。ドライバー・価格を徹底比較。",
     type: "website",
     url: `${BASE_URL}/earphones/vs`,
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary",
-    title: "ゲーミングイヤホン 比較一覧【2025年】",
+    title: "ゲーミングイヤホン 比較一覧【2026年】",
     description: "人気ゲーミングイヤホンの2製品比較ページ一覧。",
   },
 };

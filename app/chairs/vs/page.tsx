@@ -6,11 +6,11 @@ import { VS_PAIRS } from "@/app/chairs/vs/[pair]/page";
 const BASE_URL = "https://gamespec.vercel.app";
 
 export const metadata: Metadata = {
-  title: "ゲーミングチェア 比較一覧【2025年】人気モデルを徹底比較",
+  title: "ゲーミングチェア 比較一覧【2026年】人気モデルを徹底比較",
   description: "AKRacing vs Secretlab など、人気ゲーミングチェアの2製品比較ページ一覧。素材・機能・リクライニング・価格を並べて確認できます。",
   alternates: { canonical: `${BASE_URL}/chairs/vs` },
   openGraph: {
-    title: "ゲーミングチェア 比較一覧【2025年】",
+    title: "ゲーミングチェア 比較一覧【2026年】",
     description: "人気ゲーミングチェアの2製品比較ページ一覧。素材・機能・価格を徹底比較。",
     type: "website",
     url: `${BASE_URL}/chairs/vs`,
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary",
-    title: "ゲーミングチェア 比較一覧【2025年】",
+    title: "ゲーミングチェア 比較一覧【2026年】",
     description: "人気ゲーミングチェアの2製品比較ページ一覧。",
   },
 };
