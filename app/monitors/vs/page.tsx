@@ -6,11 +6,11 @@ import { VS_PAIRS } from "@/app/monitors/vs/[pair]/page";
 const BASE_URL = "https://gamespec.vercel.app";
 
 export const metadata: Metadata = {
-  title: "ゲーミングモニター 比較一覧【2025年】人気モデルを徹底比較",
+  title: "ゲーミングモニター 比較一覧【2026年】人気モデルを徹底比較",
   description: "LG vs ASUS など、人気ゲーミングモニターの2製品比較ページ一覧。リフレッシュレート・解像度・パネル・価格を並べて確認できます。",
   alternates: { canonical: `${BASE_URL}/monitors/vs` },
   openGraph: {
-    title: "ゲーミングモニター 比較一覧【2025年】",
+    title: "ゲーミングモニター 比較一覧【2026年】",
     description: "人気ゲーミングモニターの2製品比較ページ一覧。リフレッシュレート・解像度・価格を徹底比較。",
     type: "website",
     url: `${BASE_URL}/monitors/vs`,
