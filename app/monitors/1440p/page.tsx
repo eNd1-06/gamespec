@@ -5,7 +5,7 @@ import { monitors } from "@/data/monitors";
 const BASE_URL = "https://gamespec.vercel.app";
 
 export const metadata: Metadata = {
-  title: "1440p（WQHD）ゲーミングモニターおすすめ2026【144Hz〜360Hz比較】",
+  title: "1440p（WQHD）ゲーミングモニターおすすめ2026【144Hz〜270Hz比較】",
   description: "1440p（WQHD・2560×1440）ゲーミングモニターのおすすめをリフレッシュレート・パネル別に比較。FPS・RPG向けWQHDモデルをスペックデータで厳選紹介。",
   alternates: { canonical: `${BASE_URL}/monitors/1440p` },
   openGraph: {
