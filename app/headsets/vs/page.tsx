@@ -6,11 +6,11 @@ import { VS_PAIRS } from "@/app/headsets/vs/[pair]/page";
 const BASE_URL = "https://gamespec.vercel.app";
 
 export const metadata: Metadata = {
-  title: "ゲーミングヘッドセット 比較一覧【2025年】人気モデルを徹底比較",
+  title: "ゲーミングヘッドセット 比較一覧【2026年】人気モデルを徹底比較",
   description: "Arctis Nova Pro vs G Pro X 2 など、人気ゲーミングヘッドセットの2製品比較ページ一覧。接続方式・バッテリー・ANC・価格を並べて確認できます。",
   alternates: { canonical: `${BASE_URL}/headsets/vs` },
   openGraph: {
-    title: "ゲーミングヘッドセット 比較一覧【2025年】",
+    title: "ゲーミングヘッドセット 比較一覧【2026年】",
     description: "人気ゲーミングヘッドセットの2製品比較ページ一覧。接続方式・バッテリー・価格を徹底比較。",
     type: "website",
     url: `${BASE_URL}/headsets/vs`,
