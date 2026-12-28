@@ -6,11 +6,11 @@ import { VS_PAIRS } from "@/app/gpus/vs/[pair]/page";
 const BASE_URL = "https://gamespec.vercel.app";
 
 export const metadata: Metadata = {
-  title: "GPU 比較一覧【2025年】人気グラフィックカードを徹底比較",
+  title: "GPU 比較一覧【2026年】人気グラフィックカードを徹底比較",
   description: "RTX 5090 vs RTX 5080 など、人気GPUの2製品比較ページ一覧。VRAM・クロック・TDP・価格を並べて確認できます。",
   alternates: { canonical: `${BASE_URL}/gpus/vs` },
   openGraph: {
-    title: "GPU 比較一覧【2025年】",
+    title: "GPU 比較一覧【2026年】",
     description: "人気GPUの2製品比較ページ一覧。VRAM・クロック・価格を徹底比較。",
     type: "website",
     url: `${BASE_URL}/gpus/vs`,
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary",
-    title: "GPU 比較一覧【2025年】",
+    title: "GPU 比較一覧【2026年】",
     description: "人気GPUの2製品比較ページ一覧。",
   },
 };
