@@ -36,7 +36,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const [slugA, slugB] = parsed;
   const kA = keyboards.find((k) => k.slug === slugA)!;
   const kB = keyboards.find((k) => k.slug === slugB)!;
-  const title = `${kA.name} vs ${kB.name} 比較【2025年】スペック・スイッチ・価格`;
+  const title = `${kA.name} vs ${kB.name} 比較【2026年】スペック・スイッチ・価格`;
   const description = `${kA.name}（${kA.switchName}・${kA.layout}・¥${kA.price.toLocaleString()}）と${kB.name}（${kB.switchName}・${kB.layout}・¥${kB.price.toLocaleString()}）を徹底比較。`;
   return {
     title,
