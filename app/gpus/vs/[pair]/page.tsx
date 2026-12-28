@@ -36,7 +36,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const [slugA, slugB] = parsed;
   const gA = gpus.find((g) => g.slug === slugA)!;
   const gB = gpus.find((g) => g.slug === slugB)!;
-  const title = `${gA.name} vs ${gB.name} 比較【2025年】GPU スペック・価格`;
+  const title = `${gA.name} vs ${gB.name} 比較【2026年】GPU スペック・価格`;
   const description = `${gA.name}（${gA.chipset}・VRAM ${gA.vram}GB・¥${gA.price.toLocaleString()}）と${gB.name}（${gB.chipset}・VRAM ${gB.vram}GB・¥${gB.price.toLocaleString()}）を徹底比較。VRAM・クロック・TDP・価格の違いを解説。`;
   return {
     title,
