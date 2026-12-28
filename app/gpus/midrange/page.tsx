@@ -5,12 +5,12 @@ import { gpus } from "@/data/gpus";
 const BASE_URL = "https://gamespec.vercel.app";
 
 export const metadata: Metadata = {
-  title: "ミドルレンジGPUおすすめ2026【RTX 4060・RX 7700比較・コスパ最強】",
-  description: "ミドルレンジゲーミングGPUのおすすめをNVIDIA・AMD別に比較。RTX 4060・RTX 4070・RX 7700 XTなどコスパ最強のミドルGPUをスペックデータで厳選紹介。",
+  title: "ミドルレンジGPUおすすめ2026【RTX 5060 Ti・RX 7700 XT比較】",
+  description: "ミドルレンジゲーミングGPUのおすすめをNVIDIA・AMD別に比較。RTX 5060 Ti・RTX 4070・RX 7700 XTなどミドルGPUをスペックデータで紹介。",
   alternates: { canonical: `${BASE_URL}/gpus/midrange` },
   openGraph: {
     title: "ミドルレンジGPUおすすめ2026 | GameSpec",
-    description: "RTX 4060・RX 7700など性能と価格のバランスが優れたミドルGPUをスペックで比較。",
+    description: "RTX 5060 Ti・RX 7700 XTなど性能と価格のバランスが優れたミドルGPUをスペックで比較。",
     type: "website",
     url: `${BASE_URL}/gpus/midrange`,
     siteName: "GameSpec",
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary",
     title: "ミドルレンジGPUおすすめ2026 | GameSpec",
-    description: "RTX 4060・RX 7700などミドルGPUをスペックで比較。",
+    description: "RTX 5060 Ti・RX 7700 XTなどミドルGPUをスペックで比較。",
   },
 };
 
