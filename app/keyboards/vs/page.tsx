@@ -6,11 +6,11 @@ import { VS_PAIRS } from "@/app/keyboards/vs/[pair]/page";
 const BASE_URL = "https://gamespec.vercel.app";
 
 export const metadata: Metadata = {
-  title: "ゲーミングキーボード 比較一覧【2025年】人気モデルを徹底比較",
+  title: "ゲーミングキーボード 比較一覧【2026年】人気モデルを徹底比較",
   description: "G Pro X TKL vs Apex Pro TKL など、人気ゲーミングキーボードの2製品比較ページ一覧。スイッチ・アクチュエーション・接続方式・価格を並べて確認できます。",
   alternates: { canonical: `${BASE_URL}/keyboards/vs` },
   openGraph: {
-    title: "ゲーミングキーボード 比較一覧【2025年】",
+    title: "ゲーミングキーボード 比較一覧【2026年】",
     description: "人気ゲーミングキーボードの2製品比較ページ一覧。スイッチ・ポーリングレート・価格を徹底比較。",
     type: "website",
     url: `${BASE_URL}/keyboards/vs`,
