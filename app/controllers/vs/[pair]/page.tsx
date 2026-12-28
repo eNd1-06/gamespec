@@ -39,7 +39,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const [slugA, slugB] = parsed;
   const cA = controllers.find((c) => c.slug === slugA)!;
   const cB = controllers.find((c) => c.slug === slugB)!;
-  const title = `${cA.name} vs ${cB.name} 比較【2025年】コントローラー スペック・価格`;
+  const title = `${cA.name} vs ${cB.name} 比較【2026年】コントローラー スペック・価格`;
   const description = `${cA.name}（${cA.platform}・¥${cA.price.toLocaleString()}）と${cB.name}（${cB.platform}・¥${cB.price.toLocaleString()}）を徹底比較。機能・接続方式・価格の違いを解説。`;
   return {
     title,
