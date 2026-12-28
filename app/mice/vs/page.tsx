@@ -6,11 +6,11 @@ import { VS_PAIRS } from "@/app/mice/vs/[pair]/page";
 const BASE_URL = "https://gamespec.vercel.app";
 
 export const metadata: Metadata = {
-  title: "ゲーミングマウス 比較一覧【2025年】人気モデルを徹底比較",
+  title: "ゲーミングマウス 比較一覧【2026年】人気モデルを徹底比較",
   description: "G Pro X Superlight 2 vs Viper V3 Pro など、人気ゲーミングマウスの2製品比較ページ一覧。重さ・センサー・ポーリングレート・価格を並べて確認できます。",
   alternates: { canonical: `${BASE_URL}/mice/vs` },
   openGraph: {
-    title: "ゲーミングマウス 比較一覧【2025年】",
+    title: "ゲーミングマウス 比較一覧【2026年】",
     description: "人気ゲーミングマウスの2製品比較ページ一覧。重さ・センサー・価格を徹底比較。",
     type: "website",
     url: `${BASE_URL}/mice/vs`,
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary",
-    title: "ゲーミングマウス 比較一覧【2025年】",
+    title: "ゲーミングマウス 比較一覧【2026年】",
     description: "人気ゲーミングマウスの2製品比較ページ一覧。",
   },
 };
