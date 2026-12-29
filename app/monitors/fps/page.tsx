@@ -5,12 +5,12 @@ import { monitors } from "@/data/monitors";
 const BASE_URL = "https://gamespec.vercel.app";
 
 export const metadata: Metadata = {
-  title: "FPS向けゲーミングモニターおすすめ2026【144Hz・240Hz・360Hz比較】",
-  description: "FPS・APEX向けゲーミングモニターのおすすめを144Hz・240Hz・360Hz別に比較。応答速度1ms以下・低遅延パネルをスペックデータで厳選紹介。",
+  title: "FPS向けゲーミングモニターおすすめ2026【144Hz・240Hz・360Hz以上比較】",
+  description: "FPS・APEX向けゲーミングモニターのおすすめを144Hz・240Hz・360Hz以上別に比較。リフレッシュレート・応答速度・パネルタイプ・価格で比較。",
   alternates: { canonical: `${BASE_URL}/monitors/fps` },
   openGraph: {
     title: "FPS向けゲーミングモニターおすすめ2026 | GameSpec",
-    description: "144Hz・240Hz・360HzのFPS向けゲーミングモニターをスペックで比較。応答速度・パネルタイプ・価格で厳選。",
+    description: "144Hz・240Hz・360Hz以上のFPS向けゲーミングモニターをスペックで比較。応答速度・パネルタイプ・価格で比較。",
     type: "website",
     url: `${BASE_URL}/monitors/fps`,
     siteName: "GameSpec",
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary",
     title: "FPS向けゲーミングモニターおすすめ2026 | GameSpec",
-    description: "144Hz・240Hz・360HzのFPS向けゲーミングモニターをスペックで比較。",
+    description: "144Hz・240Hz・360Hz以上のFPS向けゲーミングモニターをスペックで比較。",
   },
 };
 
@@ -88,7 +88,7 @@ export default function FpsMonitorPage() {
       <main className="max-w-3xl mx-auto px-4 py-8">
         <h1 className="text-2xl font-bold text-white mb-2">FPS向けゲーミングモニターおすすめ2026</h1>
         <p className="text-sm text-gray-400 mb-8">
-          APEX・Valorant・CS2などFPS向けモニターを144Hz・240Hz・360Hz別に掲載。リフレッシュレート・応答速度・パネルタイプをスコア化して厳選。全{monitors.length}製品から抽出しています。
+          APEX・Valorant・CS2などFPS向けモニターを144Hz・240Hz・360Hz以上別に掲載。リフレッシュレート・応答速度・パネルタイプをスコア化して厳選。全{monitors.length}製品から抽出しています。
         </p>
 
         {/* FPS向けの選び方 */}
