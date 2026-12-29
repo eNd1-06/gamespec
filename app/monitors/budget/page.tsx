@@ -5,12 +5,12 @@ import { monitors } from "@/data/monitors";
 const BASE_URL = "https://gamespec.vercel.app";
 
 export const metadata: Metadata = {
-  title: "安いゲーミングモニターおすすめ2026【3万円以下・コスパ最強比較】",
-  description: "安いゲーミングモニターのおすすめを3万円以下・2万円以下に分けて比較。144Hz・165Hz対応のコスパ最強モデルをスペックデータで厳選紹介。",
+  title: "安いゲーミングモニターおすすめ2026【2万円・3万円・4万円以下を価格帯別比較】",
+  description: "安いゲーミングモニターを2万円以下・2〜3万円・3〜4万円の価格帯別に、リフレッシュレート・応答速度・パネル・価格で比較。",
   alternates: { canonical: `${BASE_URL}/monitors/budget` },
   openGraph: {
     title: "安いゲーミングモニターおすすめ2026 | GameSpec",
-    description: "3万円以下・2万円以下の安いゲーミングモニターを144Hz・パネル・価格で比較。",
+    description: "2万円以下・2〜3万円・3〜4万円の安いゲーミングモニターをリフレッシュレート・パネル・価格で比較。",
     type: "website",
     url: `${BASE_URL}/monitors/budget`,
     siteName: "GameSpec",
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary",
     title: "安いゲーミングモニターおすすめ2026 | GameSpec",
-    description: "3万円以下コスパ最強ゲーミングモニターをスペックで比較。",
+    description: "4万円以下の安いゲーミングモニターを価格帯別にスペックで比較。",
   },
 };
 
