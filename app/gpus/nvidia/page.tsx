@@ -5,8 +5,8 @@ import { gpus } from "@/data/gpus";
 const BASE_URL = "https://gamespec.vercel.app";
 
 export const metadata: Metadata = {
-  title: "NVIDIAゲーミングGPUおすすめ2026【RTX 50・40シリーズ全モデル比較】",
-  description: "NVIDIAゲーミングGPUのおすすめをRTX 5090・5080・4090・4070・4060などシリーズ別に比較。DLSS・レイトレーシング対応モデルをスペックデータで厳選紹介。",
+  title: "NVIDIAゲーミングGPUおすすめ2026【RTX 50・40シリーズ比較】",
+  description: "NVIDIAゲーミングGPUのおすすめをRTX 5090・5080・4090・4070・4060などシリーズ別に、VRAM・TDP・価格で比較。",
   alternates: { canonical: `${BASE_URL}/gpus/nvidia` },
   openGraph: {
     title: "NVIDIAゲーミングGPUおすすめ2026 | GameSpec",
