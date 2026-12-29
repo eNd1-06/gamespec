@@ -5,12 +5,12 @@ import { mice } from "@/data/mice";
 const BASE_URL = "https://gamespec.vercel.app";
 
 export const metadata: Metadata = {
-  title: "APEXにおすすめのゲーミングマウス2026【軽量・低遅延・プロ使用率】",
-  description: "APEX Legends向けゲーミングマウスのおすすめを厳選紹介。軽量50〜70g・高ポーリングレート・無線対応モデルをスペックデータで比較。プロゲーマー使用率も掲載。",
+  title: "APEXにおすすめのゲーミングマウス2026【軽量・低遅延モデル比較】",
+  description: "APEX Legends向けゲーミングマウスのおすすめを厳選紹介。軽量モデルを重さ・ポーリングレート・接続方式・価格のスペックデータで比較。",
   alternates: { canonical: `${BASE_URL}/mice/apex` },
   openGraph: {
     title: "APEXにおすすめのゲーミングマウス2026 | GameSpec",
-    description: "APEX Legends向け軽量ゲーミングマウスをスペックで比較。50〜70g・高ポーリングレート・無線対応モデルを厳選。",
+    description: "APEX Legends向け軽量ゲーミングマウスを重さ・ポーリングレート・接続方式・価格で比較。",
     type: "website",
     url: `${BASE_URL}/mice/apex`,
     siteName: "GameSpec",
