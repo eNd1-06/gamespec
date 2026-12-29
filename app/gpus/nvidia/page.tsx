@@ -105,37 +105,37 @@ export default function NvidiaGpuPage() {
         <nav className="bg-gray-900 border border-gray-800 rounded-xl p-4 mb-8">
           <p className="text-xs text-gray-500 mb-2">目次</p>
           <ul className="space-y-1">
-            {flagship.length > 0 && <li><a href="#flagship" className="text-sm text-blue-400 hover:text-blue-300">▶ フラッグシップ（RTX 5090・5080）</a></li>}
-            {highend.length > 0 && <li><a href="#highend" className="text-sm text-blue-400 hover:text-blue-300">▶ ハイエンド（RTX 5070 Ti・4090・4080）</a></li>}
-            {midrange.length > 0 && <li><a href="#midrange" className="text-sm text-blue-400 hover:text-blue-300">▶ ミドル（RTX 5070・4070・4060 Ti）</a></li>}
-            {entry.length > 0 && <li><a href="#entry" className="text-sm text-blue-400 hover:text-blue-300">▶ エントリー（RTX 4060・4050）</a></li>}
+            {flagship.length > 0 && <li><a href="#flagship" className="text-sm text-blue-400 hover:text-blue-300">▶ フラッグシップ（RTX 5090・5080・4090・4080 SUPER）</a></li>}
+            {highend.length > 0 && <li><a href="#highend" className="text-sm text-blue-400 hover:text-blue-300">▶ ハイエンド（RTX 5070 Ti・5070・4070 Ti SUPER・4070 SUPER）</a></li>}
+            {midrange.length > 0 && <li><a href="#midrange" className="text-sm text-blue-400 hover:text-blue-300">▶ ミドル（RTX 5060 Ti・4070・4060 Ti）</a></li>}
+            {entry.length > 0 && <li><a href="#entry" className="text-sm text-blue-400 hover:text-blue-300">▶ エントリー（RTX 5060・4060）</a></li>}
           </ul>
         </nav>
 
         {flagship.length > 0 && (
           <section id="flagship" className="mb-12">
-            <h2 className="text-lg font-bold text-white mb-1">フラッグシップ（RTX 5090・5080）</h2>
+            <h2 className="text-lg font-bold text-white mb-1">フラッグシップ（RTX 5090・5080・4090・4080 SUPER）</h2>
             <p className="text-xs text-gray-500 mb-4">妥協なき最高性能。4K・8K・最高画質でのゲーム・クリエイティブ作業向け。</p>
             <div className="space-y-3">{flagship.map((g, i) => <GpuCard key={g.slug} gpu={g} rank={i + 1} badge="最高性能" />)}</div>
           </section>
         )}
         {highend.length > 0 && (
           <section id="highend" className="mb-12">
-            <h2 className="text-lg font-bold text-white mb-1">ハイエンド（RTX 4090・4080・5070 Ti）</h2>
+            <h2 className="text-lg font-bold text-white mb-1">ハイエンド（RTX 5070 Ti・5070・4070 Ti SUPER・4070 SUPER）</h2>
             <p className="text-xs text-gray-500 mb-4">4K高フレームレート・1440p最高設定を快適に動かせるクラス。</p>
             <div className="space-y-3">{highend.map((g, i) => <GpuCard key={g.slug} gpu={g} rank={i + 1} badge="ハイエンド" />)}</div>
           </section>
         )}
         {midrange.length > 0 && (
           <section id="midrange" className="mb-12">
-            <h2 className="text-lg font-bold text-white mb-1">ミドル（RTX 5070・4070・4060 Ti）</h2>
+            <h2 className="text-lg font-bold text-white mb-1">ミドル（RTX 5060 Ti・4070・4060 Ti）</h2>
             <p className="text-xs text-gray-500 mb-4">FPS・APEX向け1080p〜1440p高フレームレートを実現するコスパゾーン。</p>
             <div className="space-y-3">{midrange.map((g, i) => <GpuCard key={g.slug} gpu={g} rank={i + 1} badge="ミドル" />)}</div>
           </section>
         )}
         {entry.length > 0 && (
           <section id="entry" className="mb-12">
-            <h2 className="text-lg font-bold text-white mb-1">エントリー（RTX 4060・4050）</h2>
+            <h2 className="text-lg font-bold text-white mb-1">エントリー（RTX 5060・4060）</h2>
             <p className="text-xs text-gray-500 mb-4">初めてのゲーミングPC・予算重視の方向け。フルHD144Hzを安定して動かせる。</p>
             <div className="space-y-3">{entry.map((g, i) => <GpuCard key={g.slug} gpu={g} rank={i + 1} badge="エントリー" />)}</div>
           </section>
