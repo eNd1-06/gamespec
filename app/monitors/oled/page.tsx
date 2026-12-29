@@ -6,7 +6,7 @@ const BASE_URL = "https://gamespec.vercel.app";
 
 export const metadata: Metadata = {
   title: "OLEDゲーミングモニターおすすめ2026【QD-OLED・焼き付き対策・比較】",
-  description: "OLEDゲーミングモニターのおすすめをQD-OLED・W-OLED別に比較。応答速度0.03ms・無限コントラストのOLEDパネルをサイズ・リフレッシュレート・価格で厳選紹介。",
+  description: "OLEDゲーミングモニターのおすすめをQD-OLED・W-OLED別に比較。応答速度・リフレッシュレート・サイズ・価格で比較できます。",
   alternates: { canonical: `${BASE_URL}/monitors/oled` },
   openGraph: {
     title: "OLEDゲーミングモニターおすすめ2026 | GameSpec",
@@ -85,7 +85,7 @@ export default function OledMonitorPage() {
       <main className="max-w-3xl mx-auto px-4 py-8">
         <h1 className="text-2xl font-bold text-white mb-2">OLEDゲーミングモニターおすすめ2026</h1>
         <p className="text-sm text-gray-400 mb-8">
-          応答速度0.03ms・無限コントラストを誇るOLEDゲーミングモニターを厳選。QD-OLED・W-OLED別に比較。全{monitors.length}製品中、OLEDモデル{oledMonitors.length}製品を掲載。
+          応答速度の速さと真の黒が特徴のOLEDゲーミングモニターを、QD-OLED・W-OLED別に比較。全{monitors.length}製品中、OLEDモデル{oledMonitors.length}製品を掲載。
         </p>
 
         {/* OLEDの特徴 */}
@@ -94,7 +94,7 @@ export default function OledMonitorPage() {
           <ul className="space-y-2 text-sm text-gray-400">
             <li className="flex gap-2">
               <span className="text-purple-400 font-bold shrink-0">①</span>
-              <span><span className="text-white font-bold">応答速度0.03ms（GTG）</span> — IPSの最速1msを大幅に上回る。残像感がほぼゼロで動体視力を最大限活かせる。FPS・APEXの高速エイムに直結。</span>
+              <span><span className="text-white font-bold">応答速度は最速0.03ms（GTG）</span> — 掲載モデルでは0.03〜0.5msと幅があるため、各カードの数値で確認を。残像感が少なく、FPS・APEXの高速エイムに向く。</span>
             </li>
             <li className="flex gap-2">
               <span className="text-purple-400 font-bold shrink-0">②</span>
