@@ -5,12 +5,12 @@ import { keyboards } from "@/data/keyboards";
 const BASE_URL = "https://gamespec.vercel.app";
 
 export const metadata: Metadata = {
-  title: "無線ゲーミングキーボードおすすめ2026【遅延なし・FPS向け・TKL比較】",
-  description: "無線ゲーミングキーボードのおすすめを2.4GHz・TKL・ホットスワップ別に比較。遅延なしワイヤレスのFPS向けモデルをスペックデータで厳選紹介。",
+  title: "無線ゲーミングキーボードおすすめ2026【低遅延・FPS向け・TKL比較】",
+  description: "無線ゲーミングキーボードのおすすめを2.4GHz・TKL・コンパクト別に比較。FPS向けモデルをポーリングレート・レイアウト・スイッチ・価格で比べられます。",
   alternates: { canonical: `${BASE_URL}/keyboards/wireless` },
   openGraph: {
     title: "無線ゲーミングキーボードおすすめ2026 | GameSpec",
-    description: "2.4GHz遅延なし無線ゲーミングキーボードをレイアウト・スイッチ・価格で比較。",
+    description: "2.4GHz低遅延の無線ゲーミングキーボードをレイアウト・スイッチ・価格で比較。",
     type: "website",
     url: `${BASE_URL}/keyboards/wireless`,
     siteName: "GameSpec",
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary",
     title: "無線ゲーミングキーボードおすすめ2026 | GameSpec",
-    description: "2.4GHz遅延なし無線ゲーミングキーボードをスペックで比較。",
+    description: "2.4GHz低遅延の無線ゲーミングキーボードをスペックで比較。",
   },
 };
 
