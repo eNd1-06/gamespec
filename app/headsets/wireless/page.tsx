@@ -5,12 +5,12 @@ import { headsets } from "@/data/headsets";
 const BASE_URL = "https://gamespec.vercel.app";
 
 export const metadata: Metadata = {
-  title: "無線ゲーミングヘッドセットおすすめ2026【2.4GHz・遅延なし・FPS向け比較】",
-  description: "無線ゲーミングヘッドセットのおすすめを2.4GHz・バッテリー寿命・重さ別に比較。遅延なしワイヤレスのFPS・APEX向けモデルをスペックデータで厳選紹介。",
+  title: "無線ゲーミングヘッドセットおすすめ2026【2.4GHz・低遅延・FPS向け比較】",
+  description: "無線ゲーミングヘッドセットのおすすめを2.4GHz・バッテリー寿命・重さ別に比較。低遅延ワイヤレスのFPS・APEX向けモデルを重さ・バッテリー寿命・価格で比較できます。",
   alternates: { canonical: `${BASE_URL}/headsets/wireless` },
   openGraph: {
     title: "無線ゲーミングヘッドセットおすすめ2026 | GameSpec",
-    description: "2.4GHz遅延なし無線ゲーミングヘッドセットを重さ・バッテリー・価格で比較。",
+    description: "2.4GHz低遅延無線ゲーミングヘッドセットを重さ・バッテリー・価格で比較。",
     type: "website",
     url: `${BASE_URL}/headsets/wireless`,
     siteName: "GameSpec",
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary",
     title: "無線ゲーミングヘッドセットおすすめ2026 | GameSpec",
-    description: "2.4GHz遅延なし無線ゲーミングヘッドセットをスペックで比較。",
+    description: "2.4GHz低遅延無線ゲーミングヘッドセットを重さ・バッテリー・価格で比較。",
   },
 };
 
@@ -95,7 +95,7 @@ export default function WirelessHeadsetPage() {
       <main className="max-w-3xl mx-auto px-4 py-8">
         <h1 className="text-2xl font-bold text-white mb-2">無線ゲーミングヘッドセットおすすめ2026</h1>
         <p className="text-sm text-gray-400 mb-8">
-          2.4GHz対応の遅延なしワイヤレスゲーミングヘッドセットを厳選。重さ・バッテリー寿命・価格でスコア化。全{headsets.length}製品中、無線対応{wirelessHeadsets.length}製品を掲載。
+          2.4GHz対応の低遅延ワイヤレスゲーミングヘッドセットを掲載。重さ・バッテリー寿命・価格でスコア化。全{headsets.length}製品中、無線対応{wirelessHeadsets.length}製品を掲載。
         </p>
 
         {/* 無線ヘッドセットの選び方 */}
