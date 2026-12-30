@@ -5,12 +5,12 @@ import { mice } from "@/data/mice";
 const BASE_URL = "https://gamespec.vercel.app";
 
 export const metadata: Metadata = {
-  title: "無線ゲーミングマウスおすすめ2026【遅延なし・FPS向け比較】",
-  description: "無線ゲーミングマウスのおすすめを2.4GHzワイヤレスモデルで比較。遅延ゼロのFPS向けワイヤレスマウスをポーリングレート・重さ・バッテリー寿命で厳選紹介。",
+  title: "無線ゲーミングマウスおすすめ2026【低遅延・FPS向け比較】",
+  description: "無線ゲーミングマウスのおすすめを2.4GHzワイヤレスモデルで比較。FPS向けワイヤレスマウスをポーリングレート・重さ・価格で比較できます。",
   alternates: { canonical: `${BASE_URL}/mice/wireless` },
   openGraph: {
     title: "無線ゲーミングマウスおすすめ2026 | GameSpec",
-    description: "2.4GHz遅延なし無線ゲーミングマウスをポーリングレート・重さ・価格で比較。FPS・APEX向けワイヤレスモデルを厳選。",
+    description: "2.4GHz低遅延の無線ゲーミングマウスをポーリングレート・重さ・価格で比較。FPS・APEX向けワイヤレスモデルを掲載。",
     type: "website",
     url: `${BASE_URL}/mice/wireless`,
     siteName: "GameSpec",
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary",
     title: "無線ゲーミングマウスおすすめ2026 | GameSpec",
-    description: "2.4GHz遅延なし無線ゲーミングマウスをスペックで比較。",
+    description: "2.4GHz低遅延の無線ゲーミングマウスをスペックで比較。",
   },
 };
 
