@@ -107,7 +107,7 @@ export default function AmdGpuPage() {
           <ul className="space-y-1">
             {flagship.length > 0 && <li><a href="#flagship" className="text-sm text-blue-400 hover:text-blue-300">▶ フラッグシップ（RX 7900 XTX・XT）</a></li>}
             {highend.length > 0 && <li><a href="#highend" className="text-sm text-blue-400 hover:text-blue-300">▶ ハイエンド（RX 9070 XT・9070・7800 XT）</a></li>}
-            {midrange.length > 0 && <li><a href="#midrange" className="text-sm text-blue-400 hover:text-blue-300">▶ ミドル（RX 7700 XT・7600 XT）</a></li>}
+            {midrange.length > 0 && <li><a href="#midrange" className="text-sm text-blue-400 hover:text-blue-300">▶ ミドル（RX 9070・7700 XT・7600 XT）</a></li>}
             {entry.length > 0 && <li><a href="#entry" className="text-sm text-blue-400 hover:text-blue-300">▶ エントリー（RX 7600・7500 XT）</a></li>}
           </ul>
         </nav>
@@ -128,7 +128,7 @@ export default function AmdGpuPage() {
         )}
         {midrange.length > 0 && (
           <section id="midrange" className="mb-12">
-            <h2 className="text-lg font-bold text-white mb-1">ミドル（RX 7700 XT・7600 XT）</h2>
+            <h2 className="text-lg font-bold text-white mb-1">ミドル（RX 9070・7700 XT・7600 XT）</h2>
             <p className="text-xs text-gray-500 mb-4">VRAM重視のコスパゾーン。同価格NVIDIA比でVRAMが多いモデルが多い。</p>
             <div className="space-y-3">{midrange.map((g, i) => <GpuCard key={g.slug} gpu={g} rank={i + 1} badge="ミドル" />)}</div>
           </section>
