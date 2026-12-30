@@ -6,7 +6,7 @@ const BASE_URL = "https://gamespec.vercel.app";
 
 export const metadata: Metadata = {
   title: "FPS向けゲーミングヘッドセットおすすめ2026【定位感・軽量・無線比較】",
-  description: "FPS・APEX向けゲーミングヘッドセットのおすすめを定位感・軽さ・接続方式別に比較。足音が聞こえやすい空間オーディオ対応モデルをスペックデータで厳選紹介。",
+  description: "FPS・APEX向けゲーミングヘッドセットのおすすめを定位感・軽さ・接続方式別に比較。重さ・バーチャルサラウンド対応・価格で比べられます。",
   alternates: { canonical: `${BASE_URL}/headsets/fps` },
   openGraph: {
     title: "FPS向けゲーミングヘッドセットおすすめ2026 | GameSpec",
@@ -105,7 +105,7 @@ export default function FpsHeadsetPage() {
             </li>
             <li className="flex gap-2">
               <span className="text-blue-400 font-bold shrink-0">③</span>
-              <span><span className="text-white font-bold">2.4GHzワイヤレスか有線</span> — Bluetoothは遅延があるためFPSには不向き。2.4GHz専用ドングルで遅延なし無線、またはUSB/3.5mm有線が競技向き。</span>
+              <span><span className="text-white font-bold">2.4GHzワイヤレスか有線</span> — Bluetoothは遅延があるためFPSには不向き。2.4GHz専用ドングルで低遅延の無線、またはUSB/3.5mm有線が競技向き。</span>
             </li>
           </ul>
         </section>
@@ -136,7 +136,7 @@ export default function FpsHeadsetPage() {
         {wirelessFps.length > 0 && (
           <section id="wireless" className="mb-12">
             <h2 className="text-lg font-bold text-white mb-1">無線FPSヘッドセット TOP5</h2>
-            <p className="text-xs text-gray-500 mb-4">2.4GHz対応の遅延なしワイヤレスモデル。コードの煩わしさなしでFPSに集中。</p>
+            <p className="text-xs text-gray-500 mb-4">2.4GHz対応の低遅延ワイヤレスモデル。コードの煩わしさなしでFPSに集中。</p>
             <div className="space-y-3">
               {wirelessFps.map((h, i) => (
                 <HeadsetCard key={h.slug} headset={h} rank={i + 1} badge="無線" />
