@@ -6,7 +6,7 @@ const BASE_URL = "https://gamespec.vercel.app";
 
 export const metadata: Metadata = {
   title: "エルゴノミクスゲーミングチェアおすすめ2026【腰痛対策・長時間作業向け比較】",
-  description: "エルゴノミクスゲーミングチェアのおすすめを腰痛対策・長時間プレイ向けで比較。ランバーサポート・4Dアームレスト対応モデルをスペックデータで厳選紹介。",
+  description: "エルゴノミクス型・腰痛対策・長時間プレイ向けのゲーミングチェアを、ランバーサポート・アームレストの調整方式・素材・価格で比較できます。",
   alternates: { canonical: `${BASE_URL}/chairs/ergonomic` },
   openGraph: {
     title: "エルゴノミクスゲーミングチェアおすすめ2026 | GameSpec",
@@ -93,7 +93,7 @@ export default function ErgonomicChairPage() {
       <main className="max-w-3xl mx-auto px-4 py-8">
         <h1 className="text-2xl font-bold text-white mb-2">エルゴノミクスゲーミングチェアおすすめ2026</h1>
         <p className="text-sm text-gray-400 mb-8">
-          腰痛対策・長時間プレイ向けのゲーミングチェアを厳選。ランバーサポート・4Dアームレスト・メッシュ素材などの機能でスコア化。全{chairs.length}製品から掲載。
+          エルゴノミクス型と、腰痛対策・長時間プレイ向けのゲーミングチェアを掲載。ランバーサポート・アームレストの調整方式・素材・価格は各カードで確認できます。全{chairs.length}製品から抽出しています。
         </p>
 
         {/* エルゴノミクスの重要性 */}
