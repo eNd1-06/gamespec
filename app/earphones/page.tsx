@@ -226,7 +226,7 @@ export default function EarphonePage() {
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 text-sm text-gray-400">
           <div>
             <h3 className="font-bold text-gray-300 mb-2">接続方式で選ぶ</h3>
-            <p>有線は遅延ゼロで安定、無線は快適な装着感が魅力。2.4GHz帯ワイヤレスは低遅延でFPSにも対応。Bluetooth接続は利便性重視のカジュアルゲーマー向けです。</p>
+            <p>有線は低遅延で安定、無線は快適な装着感が魅力。2.4GHz帯ワイヤレスは低遅延でFPSにも対応。Bluetooth接続は利便性重視のカジュアルゲーマー向けです。</p>
           </div>
           <div>
             <h3 className="font-bold text-gray-300 mb-2">ドライバー・音質で選ぶ</h3>
