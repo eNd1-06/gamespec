@@ -110,7 +110,7 @@ export default function GpusRankingPage() {
       </header>
       <main className="max-w-3xl mx-auto px-4 py-8">
         <h1 className="text-2xl font-bold text-white mb-2">グラフィックボード おすすめランキング2026</h1>
-        <p className="text-sm text-gray-400 mb-8">ブーストクロック・VRAM・TDP・価格のスペックデータをもとに算出したランキング。全{gpus.length}製品から厳選。</p>
+        <p className="text-sm text-gray-400 mb-8">ブーストクロック・ティア区分・VRAM・発売年をもとに算出した独自スコアによるランキング。全{gpus.length}製品から厳選。</p>
         <nav className="bg-gray-900 border border-gray-800 rounded-xl p-4 mb-10">
           <p className="text-xs text-gray-500 mb-2">目次</p>
           <ul className="space-y-1">
@@ -122,7 +122,7 @@ export default function GpusRankingPage() {
         </nav>
         <section id="overall" className="mb-12">
           <h2 className="text-lg font-bold text-white mb-1">総合おすすめランキング TOP10</h2>
-          <p className="text-xs text-gray-500 mb-4">ブーストクロック・VRAM・TDP・価格・発売年を総合スコア化して順位付け</p>
+          <p className="text-xs text-gray-500 mb-4">ブーストクロックにティア倍率を掛けた項目と、VRAM・発売年の配点を合計した総合スコア順。TDP・価格は総合スコアに含みません（価格はコスパ区分でのみ使用）</p>
           <div className="space-y-3">{overall.map((g, i) => <RankCard key={g.slug} rank={i + 1} gpu={g} comment={comments[g.slug]}/>)}</div>
         </section>
         <section id="highend" className="mb-12">
