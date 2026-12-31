@@ -90,10 +90,10 @@ export default async function HeadsetsVsPage({ params }: Props) {
 
   if (hA.connection === "wireless" && hB.connection !== "wireless") {
     recommendA.push("無線で自由に動き回りたい");
-    recommendB.push("有線で遅延なし・充電不要の安定感が欲しい");
+    recommendB.push("有線の低遅延・充電不要の安定感が欲しい");
   } else if (hB.connection === "wireless" && hA.connection !== "wireless") {
     recommendB.push("無線で自由に動き回りたい");
-    recommendA.push("有線で遅延なし・充電不要の安定感が欲しい");
+    recommendA.push("有線の低遅延・充電不要の安定感が欲しい");
   }
 
   if (hA.anc && !hB.anc) {
