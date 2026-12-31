@@ -473,8 +473,6 @@ export const EARPHONE_VS_PAIRS: [string, string][] = [
   ["final-vr3000", "sennheiser-ie-300"],
   ["final-vr3000", "shure-se215"],
   ["final-vr3000", "final-ze3000-spd"],
-  ["razer-moray", "razer-moray-wired"],
-  ["razer-moray-wired", "final-vr3000"],
   ["final-vr2000-gaming", "razer-moray"],
   ["steelseries-tusq", "hyperx-cloud-earbuds-2"],
   ["steelseries-tusq", "razer-hammerhead-duo"],
