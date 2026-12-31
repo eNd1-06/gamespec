@@ -86,10 +86,10 @@ export default async function EarphonesVsPage({ params }: Props) {
 
   if (eA.connection === "wireless" && eB.connection !== "wireless") {
     recommendA.push("無線で快適なゲームプレイがしたい");
-    recommendB.push("有線で遅延ゼロを重視したい");
+    recommendB.push("有線の低遅延を重視したい");
   } else if (eB.connection === "wireless" && eA.connection !== "wireless") {
     recommendB.push("無線で快適なゲームプレイがしたい");
-    recommendA.push("有線で遅延ゼロを重視したい");
+    recommendA.push("有線の低遅延を重視したい");
   }
 
   if (eA.microphone && !eB.microphone) {
