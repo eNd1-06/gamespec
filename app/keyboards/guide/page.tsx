@@ -167,7 +167,7 @@ export default function KeyboardsGuidePage() {
               <ul className="text-xs text-gray-400 space-y-1">
                 <li>✓ 充電不要・安定動作</li>
                 <li>✓ 価格が安い</li>
-                <li>✓ 遅延ゼロで安心</li>
+                <li>✓ 低遅延で安心</li>
                 <li>✗ ケーブル管理が必要</li>
               </ul>
             </div>
