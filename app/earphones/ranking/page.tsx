@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 };
 
 // 総合スコア算出の考え方:
-// ① 接続方式: 有線＝遅延ゼロで競技では最高評価。2.4GHz無線も実用上ほぼ同等。Bluetooth単体は遅延リスクで減点。
+// ① 接続方式: 有線＝低遅延で競技では最高評価。2.4GHz無線も実用上ほぼ同等。Bluetooth単体は遅延リスクで減点。
 // ② 重さ: イヤホンは軽さが命。5g以下が理想。重いほど長時間使用で疲労が増す。
 // ③ ドライバー方式: ダイナミック＝低音豊か・BA＝解像度高い・ハイブリッドは両方の特性。音の分離感が定位に影響。
 // ④ マイク: ゲーム中のコミュニケーション必須。チームプレイなら加点要素。
@@ -133,7 +133,7 @@ export default function EarphonesRankingPage() {
         </section>
         <section id="wired" className="mb-12">
           <h2 className="text-lg font-bold text-white mb-1">有線イヤホン ランキング TOP5</h2>
-          <p className="text-xs text-gray-500 mb-4">遅延ゼロで安定した音質。FPSや競技ゲームで足音を正確に聞き取りたい方向け。</p>
+          <p className="text-xs text-gray-500 mb-4">低遅延で安定した音質。FPSや競技ゲームで足音を正確に聞き取りたい方向け。</p>
           <div className="space-y-3">{wired.map((e, i) => <RankCard key={e.slug} rank={i + 1} earphone={e} badge="有線" comment={comments[e.slug]}/>)}</div>
         </section>
         <section id="wireless" className="mb-12">
