@@ -122,7 +122,7 @@ export default function GamingEarphonePage() {
         <nav className="bg-gray-900 border border-gray-800 rounded-xl p-4 mb-8">
           <p className="text-xs text-gray-500 mb-2">目次</p>
           <ul className="space-y-1">
-            {wiredEarphones.length > 0 && <li><a href="#wired" className="text-sm text-blue-400 hover:text-blue-300">▶ 有線ゲーミングイヤホン（遅延ゼロ）</a></li>}
+            {wiredEarphones.length > 0 && <li><a href="#wired" className="text-sm text-blue-400 hover:text-blue-300">▶ 有線ゲーミングイヤホン（低遅延）</a></li>}
             {wirelessEarphones.length > 0 && <li><a href="#wireless" className="text-sm text-blue-400 hover:text-blue-300">▶ 無線ゲーミングイヤホン（低遅延モデル）</a></li>}
             <li><a href="#faq" className="text-sm text-blue-400 hover:text-blue-300">▶ よくある質問</a></li>
           </ul>
@@ -131,8 +131,8 @@ export default function GamingEarphonePage() {
         {/* 有線 */}
         {wiredEarphones.length > 0 && (
           <section id="wired" className="mb-12">
-            <h2 className="text-lg font-bold text-white mb-1">有線ゲーミングイヤホン（遅延ゼロ）</h2>
-            <p className="text-xs text-gray-500 mb-4">遅延が一切ない有線モデル。競技プレイ・音質重視の方に。3.5mmジャック・USB-C対応モデルが中心。</p>
+            <h2 className="text-lg font-bold text-white mb-1">有線ゲーミングイヤホン（低遅延）</h2>
+            <p className="text-xs text-gray-500 mb-4">無線に比べて遅延が小さく安定しやすい有線モデル。競技プレイ・音質重視の方に。3.5mmジャック・USB-C対応モデルが中心。</p>
             <div className="space-y-3">
               {wiredEarphones.map((ep, i) => <EarphoneCard key={ep.slug} ep={ep} rank={i + 1} badge="有線" />)}
             </div>
