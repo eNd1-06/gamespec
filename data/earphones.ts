@@ -44,7 +44,7 @@ export const earphones: GamingEarphone[] = [
     amazonUrl: "https://www.amazon.co.jp/s?k=final+VR3000&tag=gamespec-22",
     recommendFor: ["fps", "apex", "competitive"],
     releaseYear: 2021,
-    feelTags: ["足音・銃声の定位が優秀", "ゲーミング専用チューニング", "日本ブランドの高品質", "有線で遅延ゼロ"],
+    feelTags: ["足音・銃声の定位が優秀", "ゲーミング専用チューニング", "日本ブランドの高品質", "有線で低遅延"],
   },
   {
     slug: "razer-moray",
