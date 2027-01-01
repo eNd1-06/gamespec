@@ -112,7 +112,7 @@ export default function MousepadsRankingPage() {
       </header>
       <main className="max-w-3xl mx-auto px-4 py-8">
         <h1 className="text-2xl font-bold text-white mb-2">ゲーミングマウスパッド おすすめランキング2026</h1>
-        <p className="text-sm text-gray-400 mb-8">サイズ・素材・滑り感・価格のスペックデータをもとに客観的に算出。全{mousepads.length}製品から厳選。</p>
+        <p className="text-sm text-gray-400 mb-8">サイズ・縫い目加工・厚み・素材・発売年をもとに算出した独自スコアによるランキング。全{mousepads.length}製品から掲載。</p>
         <nav className="bg-gray-900 border border-gray-800 rounded-xl p-4 mb-10">
           <p className="text-xs text-gray-500 mb-2">目次</p>
           <ul className="space-y-1">
@@ -124,7 +124,7 @@ export default function MousepadsRankingPage() {
         </nav>
         <section id="overall" className="mb-12">
           <h2 className="text-lg font-bold text-white mb-1">総合おすすめランキング TOP10</h2>
-          <p className="text-xs text-gray-500 mb-4">サイズ・厚さ・ステッチ有無・価格・発売年を総合スコア化して順位付け</p>
+          <p className="text-xs text-gray-500 mb-4">サイズ・縫い目加工・厚み・素材・発売年を合計した総合スコア順。価格と滑り感（速度系／コントロール系）は総合スコアに含みません（価格はコスパ区分の対象を3,000円以下に絞る条件としてのみ使用）</p>
           <div className="space-y-3">{overall.map((p, i) => <RankCard key={p.slug} rank={i + 1} pad={p} comment={comments[p.slug]}/>)}</div>
         </section>
         <section id="large" className="mb-12">
