@@ -151,7 +151,7 @@ export default function HeadsetsRankingPage() {
 
       <main className="max-w-3xl mx-auto px-4 py-8">
         <h1 className="text-2xl font-bold text-white mb-2">ゲーミングヘッドセット おすすめランキング2026</h1>
-        <p className="text-sm text-gray-400 mb-8">重さ・無線・ANC・価格・発売年のスペックデータをもとに客観的に算出したランキング。全{headsets.length}製品から厳選。</p>
+        <p className="text-sm text-gray-400 mb-8">コミュニティ評価・重さ・バーチャルサラウンド・接続方式・マイク・発売年・実機テスト評価をもとに算出した独自スコアによるランキング。全{headsets.length}製品から掲載。</p>
 
         <nav className="bg-gray-900 border border-gray-800 rounded-xl p-4 mb-10">
           <p className="text-xs text-gray-500 mb-2">目次</p>
@@ -165,7 +165,7 @@ export default function HeadsetsRankingPage() {
 
         <section id="overall" className="mb-12">
           <h2 className="text-lg font-bold text-white mb-1">総合おすすめランキング TOP10</h2>
-          <p className="text-xs text-gray-500 mb-4">重さ・無線対応・ANC・価格・発売年を総合スコア化して順位付け</p>
+          <p className="text-xs text-gray-500 mb-4">コミュニティ評価・重さ・バーチャルサラウンド・接続方式・マイク・発売年・実機テスト評価を合計した総合スコア順。ANCと価格は総合スコアに含みません（ANCは下のANC対応区分でのみ使用）</p>
           <div className="space-y-3">
             {overall.map((h, i) => <RankCard key={h.slug} rank={i + 1} headset={h} comment={comments[h.slug]}/>)}
           </div>
