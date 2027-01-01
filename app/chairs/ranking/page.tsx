@@ -108,7 +108,7 @@ export default function ChairsRankingPage() {
       </header>
       <main className="max-w-3xl mx-auto px-4 py-8">
         <h1 className="text-2xl font-bold text-white mb-2">ゲーミングチェア おすすめランキング2026</h1>
-        <p className="text-sm text-gray-400 mb-8">ランバーサポート・アームレスト自由度・素材・発売年のスペックデータをもとに算出。全{chairs.length}製品から厳選。</p>
+        <p className="text-sm text-gray-400 mb-8">ランバーサポート・アームレスト自由度・素材・発売年をもとに算出した独自スコアによるランキング。全{chairs.length}製品から掲載。</p>
         <nav className="bg-gray-900 border border-gray-800 rounded-xl p-4 mb-10">
           <p className="text-xs text-gray-500 mb-2">目次</p>
           <ul className="space-y-1">
@@ -120,7 +120,7 @@ export default function ChairsRankingPage() {
         </nav>
         <section id="overall" className="mb-12">
           <h2 className="text-lg font-bold text-white mb-1">総合おすすめランキング TOP10</h2>
-          <p className="text-xs text-gray-500 mb-4">ランバーサポート・アームレスト自由度・素材・発売年を総合スコア化して順位付け</p>
+          <p className="text-xs text-gray-500 mb-4">ランバーサポート・アームレスト自由度・素材・発売年を合計した総合スコア順。リクライニング角度・フットレスト・価格は総合スコアに含みません（価格はコスパ区分の対象を4万円以下に絞る条件としてのみ使用）</p>
           <div className="space-y-3">{overall.map((c, i) => <RankCard key={c.slug} rank={i + 1} chair={c} comment={comments[c.slug]}/>)}</div>
         </section>
         <section id="backpain" className="mb-12">
