@@ -159,7 +159,7 @@ export default function MonitorsRankingPage() {
 
       <main className="max-w-3xl mx-auto px-4 py-8">
         <h1 className="text-2xl font-bold text-white mb-2">ゲーミングモニター おすすめランキング2026</h1>
-        <p className="text-sm text-gray-400 mb-8">リフレッシュレート・解像度・パネル種類・価格のスペックデータをもとに客観的に算出したランキング。全{monitors.length}製品から厳選。</p>
+        <p className="text-sm text-gray-400 mb-8">コミュニティ評価・リフレッシュレート・応答速度・パネル種類・発売年・実機テスト評価をもとに算出した独自スコアによるランキング。全{monitors.length}製品から掲載。</p>
 
         <nav className="bg-gray-900 border border-gray-800 rounded-xl p-4 mb-10">
           <p className="text-xs text-gray-500 mb-2">目次</p>
@@ -173,7 +173,7 @@ export default function MonitorsRankingPage() {
 
         <section id="overall" className="mb-12">
           <h2 className="text-lg font-bold text-white mb-1">総合おすすめランキング TOP10</h2>
-          <p className="text-xs text-gray-500 mb-4">Hz・解像度・パネル・価格・発売年を総合スコア化して順位付け</p>
+          <p className="text-xs text-gray-500 mb-4">コミュニティ評価・リフレッシュレート・応答速度・パネル種類・発売年・実機テスト評価を合計した総合スコア順。解像度と価格は総合スコアに含みません（価格はコスパ区分の対象を5万円以下に絞る条件としてのみ使用）</p>
           <div className="space-y-3">
             {overall.map((m, i) => <RankCard key={m.slug} rank={i + 1} monitor={m} comment={comments[m.slug]}/>)}
           </div>
