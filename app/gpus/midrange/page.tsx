@@ -112,8 +112,8 @@ export default function MidrangeGpuPage() {
           <p className="text-xs text-gray-500 mb-2">目次</p>
           <ul className="space-y-1">
             <li><a href="#overall" className="text-sm text-blue-400 hover:text-blue-300">▶ ミドルGPU 総合ランキング</a></li>
-            {nvidiaMiddle.length > 0 && <li><a href="#nvidia" className="text-sm text-blue-400 hover:text-blue-300">▶ NVIDIA ミドルレンジ TOP5</a></li>}
-            {amdMiddle.length > 0 && <li><a href="#amd" className="text-sm text-blue-400 hover:text-blue-300">▶ AMD ミドルレンジ TOP5</a></li>}
+            {nvidiaMiddle.length > 0 && <li><a href="#nvidia" className="text-sm text-blue-400 hover:text-blue-300">▶ NVIDIA ミドルレンジ TOP{nvidiaMiddle.length}</a></li>}
+            {amdMiddle.length > 0 && <li><a href="#amd" className="text-sm text-blue-400 hover:text-blue-300">▶ AMD ミドルレンジ TOP{amdMiddle.length}</a></li>}
             <li><a href="#faq" className="text-sm text-blue-400 hover:text-blue-300">▶ よくある質問</a></li>
           </ul>
         </nav>
@@ -132,7 +132,7 @@ export default function MidrangeGpuPage() {
         {/* NVIDIA */}
         {nvidiaMiddle.length > 0 && (
           <section id="nvidia" className="mb-12">
-            <h2 className="text-lg font-bold text-white mb-1">NVIDIA ミドルレンジ TOP5</h2>
+            <h2 className="text-lg font-bold text-white mb-1">NVIDIA ミドルレンジ TOP{nvidiaMiddle.length}</h2>
             <p className="text-xs text-gray-500 mb-4">DLSS・レイトレーシング対応。FPS向けフレーム生成（DLSS 3）も利用可能。</p>
             <div className="space-y-3">
               {nvidiaMiddle.map((g, i) => <GpuCard key={g.slug} gpu={g} rank={i + 1} badge="NVIDIA" />)}
@@ -143,7 +143,7 @@ export default function MidrangeGpuPage() {
         {/* AMD */}
         {amdMiddle.length > 0 && (
           <section id="amd" className="mb-12">
-            <h2 className="text-lg font-bold text-white mb-1">AMD ミドルレンジ TOP5</h2>
+            <h2 className="text-lg font-bold text-white mb-1">AMD ミドルレンジ TOP{amdMiddle.length}</h2>
             <p className="text-xs text-gray-500 mb-4">同価格帯でVRAMが多いモデルが多い。FSR対応で幅広いタイトルに対応。</p>
             <div className="space-y-3">
               {amdMiddle.map((g, i) => <GpuCard key={g.slug} gpu={g} rank={i + 1} badge="AMD" />)}
