@@ -118,8 +118,8 @@ export default function WirelessKeyboardPage() {
           <p className="text-xs text-gray-500 mb-2">目次</p>
           <ul className="space-y-1">
             <li><a href="#overall" className="text-sm text-blue-400 hover:text-blue-300">▶ 無線キーボード 総合おすすめランキング</a></li>
-            {wirelessTkl.length > 0 && <li><a href="#tkl" className="text-sm text-blue-400 hover:text-blue-300">▶ 無線TKL（テンキーレス）TOP5</a></li>}
-            {wirelessCompact.length > 0 && <li><a href="#compact" className="text-sm text-blue-400 hover:text-blue-300">▶ 無線コンパクト（75%・65%・60%）TOP5</a></li>}
+            {wirelessTkl.length > 0 && <li><a href="#tkl" className="text-sm text-blue-400 hover:text-blue-300">▶ 無線TKL（テンキーレス）TOP{wirelessTkl.length}</a></li>}
+            {wirelessCompact.length > 0 && <li><a href="#compact" className="text-sm text-blue-400 hover:text-blue-300">▶ 無線コンパクト（75%・65%・60%）TOP{wirelessCompact.length}</a></li>}
           </ul>
         </nav>
 
@@ -137,7 +137,7 @@ export default function WirelessKeyboardPage() {
         {/* 無線TKL */}
         {wirelessTkl.length > 0 && (
           <section id="tkl" className="mb-12">
-            <h2 className="text-lg font-bold text-white mb-1">無線TKL（テンキーレス）TOP5</h2>
+            <h2 className="text-lg font-bold text-white mb-1">無線TKL（テンキーレス）TOP{wirelessTkl.length}</h2>
             <p className="text-xs text-gray-500 mb-4">FPS・APEXプレイヤーに最も人気のサイズ。マウス可動域確保＋コードレスの最強構成。</p>
             <div className="space-y-3">
               {wirelessTkl.map((kb, i) => (
@@ -150,7 +150,7 @@ export default function WirelessKeyboardPage() {
         {/* コンパクト無線 */}
         {wirelessCompact.length > 0 && (
           <section id="compact" className="mb-12">
-            <h2 className="text-lg font-bold text-white mb-1">無線コンパクト（75%・65%・60%）TOP5</h2>
+            <h2 className="text-lg font-bold text-white mb-1">無線コンパクト（75%・65%・60%）TOP{wirelessCompact.length}</h2>
             <p className="text-xs text-gray-500 mb-4">さらなるマウス可動域確保や持ち運びを優先したい方向け。</p>
             <div className="space-y-3">
               {wirelessCompact.map((kb, i) => (
