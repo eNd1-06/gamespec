@@ -6,7 +6,7 @@ const BASE_URL = "https://gamespec.vercel.app";
 
 export const metadata: Metadata = {
   title: "ゲーミングヘッドセット おすすめランキング2026【無線・軽量・ANC別】",
-  description: "2026年版ゲーミングヘッドセットおすすめランキング。軽量TOP5・無線TOP5・ANC対応TOP5・総合おすすめTOP10をスペックデータで比較。",
+  description: "2026年版ゲーミングヘッドセットおすすめランキング。軽量TOP5・無線TOP5・ANC対応モデル・総合おすすめTOP10をスペックデータで比較。",
   alternates: { canonical: `${BASE_URL}/headsets/ranking` },
   openGraph: {
     title: "ゲーミングヘッドセット おすすめランキング2026 | GameSpec",
@@ -159,7 +159,7 @@ export default function HeadsetsRankingPage() {
             <li><a href="#overall" className="text-sm text-blue-400 hover:text-blue-300">▶ 総合おすすめランキング TOP10</a></li>
             <li><a href="#lightweight" className="text-sm text-blue-400 hover:text-blue-300">▶ 軽量ヘッドセット ランキング TOP5</a></li>
             <li><a href="#wireless" className="text-sm text-blue-400 hover:text-blue-300">▶ 無線ヘッドセット ランキング TOP5</a></li>
-            <li><a href="#anc" className="text-sm text-blue-400 hover:text-blue-300">▶ ANC対応ヘッドセット ランキング TOP5</a></li>
+            <li><a href="#anc" className="text-sm text-blue-400 hover:text-blue-300">▶ ANC対応ヘッドセット ランキング TOP{ancTop.length}</a></li>
           </ul>
         </nav>
 
@@ -188,7 +188,7 @@ export default function HeadsetsRankingPage() {
         </section>
 
         <section id="anc" className="mb-12">
-          <h2 className="text-lg font-bold text-white mb-1">ANC対応ヘッドセット ランキング TOP5</h2>
+          <h2 className="text-lg font-bold text-white mb-1">ANC対応ヘッドセット ランキング TOP{ancTop.length}</h2>
           <p className="text-xs text-gray-500 mb-4">アクティブノイズキャンセリング搭載。周囲の騒音を遮断して集中できる環境に。</p>
           <div className="space-y-3">
             {ancTop.map((h, i) => <RankCard key={h.slug} rank={i + 1} headset={h} badge="ANC" comment={comments[h.slug]}/>)}
